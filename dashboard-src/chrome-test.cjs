@@ -8,7 +8,10 @@ const path = require('node:path');
     const p = await browser.newPage({viewport:{width:1440,height:980}});
     const errors = [];
     p.on('pageerror', e => errors.push(e.message));
-    await p.goto(pathToFileURL(path.resolve('dashboard/index.html')).href);
+    const live = process.argv.includes('--live');
+    const url = live ? 'https://harshv1987.github.io/ev-charging-analytics/' : pathToFileURL(path.resolve('dashboard/index.html')).href;
+    const response = await p.goto(url);
+    if (live) assert.equal(response.status(),200);
     const data = JSON.parse(await p.textContent('#data'));
     const pick = (id,value) => p.selectOption('#'+id,String(value));
     const show = page => p.click('[data-page="'+page+'"]');
@@ -53,7 +56,15 @@ const path = require('node:path');
         assert.ok(await c.evaluate(el=>el.nextElementSibling.offsetWidth>0));
       }
       await p.mouse.move(1,1);
-      await p.screenshot({path:'docs/screenshots/'+page+'.png',fullPage:true});
+      if (count) {
+        const chart = charts.first();
+        await chart.press('ArrowRight');
+        assert.ok(await chart.evaluate(el=>el.nextElementSibling.offsetWidth>0));
+        await chart.press('Escape');
+        assert.ok(await chart.evaluate(el=>el.nextElementSibling.offsetWidth===0));
+        await chart.blur();
+      }
+      if (!live) await p.screenshot({path:'docs/screenshots/'+page+'.png',fullPage:true});
       if(page==='gap') for(const t of await options('threshold')){
         await pick('threshold',t);
         const counts=await p.locator('#gapStats tbody tr td:nth-child(4)').allTextContents();

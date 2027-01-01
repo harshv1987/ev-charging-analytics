@@ -1,14 +1,18 @@
 # EV charging analytics | Palo Alto, California
 
+## [Open the interactive EV charging dashboard ↗](https://harshv1987.github.io/ev-charging-analytics/)
+
+Explore 259,415 historical records through aggregate charts. No installation, account or download required.
+
 **When do charging sessions start, and where should operations teams investigate first?** This historical analysis covers July 2011 through December 2020, with a closer look at 2019. It connects a reproducible PostgreSQL pipeline to an interactive browser dashboard, an Excel workbook and a business briefing.
 
 [Read the findings](results/Business_Report.md) · [Excel dashboard](results/EV_Charging_Dashboard.xlsx) · [PowerPoint briefing](results/EV_Charging_Analytics_Presentation.pptx) · [Word report](results/Business_Report.docx)
 
 ## Interactive dashboard
 
-Open [dashboard/index.html](dashboard/index.html) locally in Chrome after cloning. All charts run in the browser using embedded aggregates. No database connection or sign-in is needed.
+Start with 2019 and **All recorded sites**. Select a location in the ranking to compare its monthly profile with the citywide pattern. Hover or tap a chart for individual values, or focus it and use the arrow keys. Press Escape to dismiss the tooltip.
 
-[![Overview with the monthly profile and ranked charging locations](docs/screenshots/overview.png)](docs/screenshots/overview.png)
+[![Overview with the monthly profile and ranked charging locations](docs/screenshots/overview.png)](https://harshv1987.github.io/ev-charging-analytics/)
 
 | [2019 patterns](docs/screenshots/patterns.png) | [Recorded gaps](docs/screenshots/gap.png) | [Data quality](docs/screenshots/quality.png) |
 | --- | --- | --- |
@@ -19,7 +23,7 @@ Open [dashboard/index.html](dashboard/index.html) locally in Chrome after clonin
 - **Recorded gaps** — Compare 0, 2, 5 and 10 minutes across three recorded keys. A gap between records cannot confirm that a port was available.
 - **Data quality** — Select a period to inspect eligible and excluded counts for each metric. The four top cards always describe the full dataset.
 
-**Power BI build kit** · [Import instructions](powerbi/POWER_BI_BUILD_GUIDE.md) · [DAX measures](powerbi/Measures.dax) · [Report theme](powerbi/EV_Analytics_Theme.json). The browser dashboard runs independently of Power BI. The kit contains eight aggregate tables for building a separate private report.
+**Optional Power BI build kit** · [Import instructions](powerbi/POWER_BI_BUILD_GUIDE.md) · [DAX measures](powerbi/Measures.dax) · [Report theme](powerbi/EV_Analytics_Theme.json). The browser dashboard runs independently of Power BI. The kit contains eight verified aggregate tables, 15 DAX measures, a theme and a build guide for future use. No native Power BI report has been created.
 
 ![Eligible charging starts by Pacific hour in 2019](results/charts/04_2019_hourly.png)
 
@@ -38,12 +42,25 @@ Recorded starts cannot establish customer arrivals, queue lengths or unmet deman
 
 **Explore the dashboard** by downloading the workbook and selecting year, location and fee currency. Choose 2019, All recorded sites and USD to see $110,392.56 in recorded fees. A blank can indicate insufficient observations. Fees stay in their recorded currency and do not establish revenue.
 
-## Architecture and methods
+## Architecture and technology stack
+
+| Layer | Technology | Role |
+| --- | --- | --- |
+| Preparation | Python 3.12, pandas, NumPy | Audit records and apply eligibility rules |
+| Storage and analysis | PostgreSQL 17, SQL | Validate the load and compute grouped metrics locally |
+| Web dashboard | HTML, CSS, JavaScript, Canvas, GitHub Pages | Filter embedded aggregates entirely in the browser |
+| Reporting | Matplotlib, XlsxWriter, python-docx, python-pptx | Generate charts, Excel, Word and PowerPoint files |
+| Testing | Python Decimal, Node.js, Playwright with Chrome | Compare released values and exercise browser controls |
+
+Only the standalone dashboard is served from the Pages branch. PostgreSQL stays local. The public page makes no database queries and requires no analytics service.
+
 
 ```text
 City CSV → SHA-256 verification → Python audit and cleaning → private staging
     → PostgreSQL load and field checks → read-only SQL aggregates
-    → Python reconciliation → Matplotlib charts, Excel, Word and PowerPoint
+    → Python reconciliation
+        ├─ Embedded aggregate JSON → interactive dashboard → GitHub Pages
+        └─ Matplotlib charts, Excel, Word and PowerPoint
 ```
 
 1. **Prepare** — Python, pandas and NumPy preserve source lineage, identify exact duplicates and apply separate eligibility rules for each metric. [Cleaning code](approved/pa04/) · [81-field dictionary](evidence/pa04/data_dictionary.csv)
@@ -73,6 +90,8 @@ Generated files stay under `private/runs/pa05.*/portfolio_results/`. The checked
 ```
 
 ### Verify the dashboard
+
+For offline viewing, open [dashboard/index.html](dashboard/index.html) after cloning. To test the published version with Chrome and Playwright installed, run `node dashboard-src/chrome-test.cjs --live`.
 
 The [release comparison](powerbi/dashboard_validation.json) covers 1,431 rows from six PostgreSQL exports, 132 eligibility rows and 12 threshold summaries. Checks compare decimal values and preserve blanks. After the local pipeline completes, run the following from the repository root.
 

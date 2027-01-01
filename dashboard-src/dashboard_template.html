@@ -23,6 +23,7 @@ main{max-width:1450px;margin:auto;padding:25px 35px 40px}h2{font-size:24px;lette
  .panel{overflow:auto}th,td{padding:9px 5px}
 }
 @media(max-width:365px){.kpis{grid-template-columns:1fr}}
+canvas:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
 </style></head><body><header><div class="brand"><div class="mark" aria-hidden="true">↯</div><div><h1>EV Charging Analytics</h1><p>City of Palo Alto · July 2011–December 2020</p></div></div><div class="status">Verified historical data · 259,415 raw records</div></header>
 <nav aria-label="Report pages"><button data-page="overview" aria-selected="true">Overview</button><button data-page="patterns" aria-selected="false">2019 patterns</button><button data-page="gap" aria-selected="false">Recorded gaps</button><button data-page="quality" aria-selected="false">Data quality</button></nav>
 <main>
@@ -67,7 +68,29 @@ function chart(id,labels,values,{kind='bar',max=null,unit='',highlight=-1}={}){
  if(kind==='bar'){values.forEach((v,i)=>{if(v===null||v===undefined)return;c.fillStyle=i===highlight?'#d8a24e':'#169387';let bw=Math.max(1,Math.min(35,dx*.66));c.fillRect(sx(i)-bw/2,sy(v),bw,t+h-sy(v))})}
  else{c.lineWidth=2;c.strokeStyle='#087e72';c.beginPath();let connected=false;values.forEach((v,i)=>{if(v===null||v===undefined){connected=false;return}if(!connected){c.moveTo(sx(i),sy(v));connected=true}else c.lineTo(sx(i),sy(v))});c.stroke();if(values.length<30)values.forEach((v,i)=>{if(v!==null&&v!==undefined){c.fillStyle='#087e72';c.beginPath();c.arc(sx(i),sy(v),3,0,Math.PI*2);c.fill()}})}
  canvas.setAttribute('role','img');canvas.setAttribute('aria-label',labels.map((label,i)=>label+': '+nf(values[i],unit?1:0)+unit).join('; '));
- canvas.addEventListener('mousemove',e=>{let i=Math.floor((e.offsetX-l)/dx);if(i<0||i>=values.length){tip.style.display='none';return} tip.textContent=labels[i]+': '+(values[i]===null?'No released value':nf(values[i],unit?1:0)+unit);tip.style.display='block';tip.style.left=Math.min(e.offsetX+10,width-tip.offsetWidth-3)+'px';tip.style.top=Math.max(0,e.offsetY-34)+'px'});canvas.addEventListener('mouseleave',()=>tip.style.display='none');
+ canvas.tabIndex=0;
+ let cursor=-1;
+ const hide=()=>{tip.style.display='none'};
+ function showPoint(i,x,y){
+   if(i<0||i>=values.length){hide();return}
+   cursor=i;
+   tip.textContent=labels[i]+': '+(values[i]==null?'No released value':nf(values[i],unit?1:0)+unit);
+   tip.style.display='block';
+   tip.style.left=Math.max(0,Math.min(x+10,width-tip.offsetWidth-3))+'px';
+   tip.style.top=Math.max(0,y-36)+'px';
+ }
+ const point=e=>showPoint(Math.floor((e.offsetX-l)/dx),e.offsetX,e.offsetY);
+ canvas.addEventListener('mousemove',point);
+ canvas.addEventListener('click',point);
+ canvas.addEventListener('mouseleave',hide);
+ canvas.addEventListener('blur',hide);
+ canvas.addEventListener('keydown',e=>{
+   if(e.key==='Escape'){hide();return}
+   if(!['ArrowLeft','ArrowRight'].includes(e.key))return;
+   e.preventDefault();
+   const i=Math.max(0,Math.min(values.length-1,cursor+(e.key==='ArrowRight'?1:-1)));
+   showPoint(i,sx(i),sy(values[i]??0));
+ });
 }
 function overview(){
  let y=Number($('#year').value),s=$('#site').value,c=$('#currency').value,r=D.annual.find(x=>x.year===y&&x.scope_key===s),f=D.fees.find(x=>x.year===y&&x.scope_key===s&&x.currency===c);
