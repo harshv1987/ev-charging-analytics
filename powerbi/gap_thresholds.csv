@@ -1,0 +1,13 @@
+recorded_port_key,threshold_minutes,valid_pairs,accommodating_pairs,accommodating_pct,mean_hypothetical_shortfall_minutes,coverage_pct
+PORT-44003f10a1fb509e,0,45,45,100.0,0.0,100.0
+PORT-44003f10a1fb509e,2,45,44,97.777778,0.022222,100.0
+PORT-44003f10a1fb509e,5,45,43,95.555556,0.155556,100.0
+PORT-44003f10a1fb509e,10,45,41,91.111111,0.533333,100.0
+PORT-a984f972ee361cca,0,54,54,100.0,0.0,100.0
+PORT-a984f972ee361cca,2,54,54,100.0,0.0,100.0
+PORT-a984f972ee361cca,5,54,54,100.0,0.0,100.0
+PORT-a984f972ee361cca,10,54,54,100.0,0.0,100.0
+PORT-28d0f94a5cfdc3aa,0,32,32,100.0,0.0,100.0
+PORT-28d0f94a5cfdc3aa,2,32,32,100.0,0.0,100.0
+PORT-28d0f94a5cfdc3aa,5,32,32,100.0,0.0,100.0
+PORT-28d0f94a5cfdc3aa,10,32,32,100.0,0.0,100.0

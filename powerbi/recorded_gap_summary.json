@@ -1,0 +1,151 @@
+{
+  "status": "DESCRIPTIVE_ONLY",
+  "recorded_site_key": "SITE-aff802815128d888",
+  "evaluation": "February 2019 Pacific; January warm-up",
+  "shared_identity_note": "PA-03: first key shares scoped EVSE/system serial with its sibling; latter two share scoped EVSE and serial. Their EVSE maps historically to three MACs/six keys. This does not prove equipment replacement, physical identity or capacity. Recorded location/MAC/port grouping is not a physical charger.",
+  "coverage_definition": "Eligible adjacent pairs / canonical February starts with a predecessor anywhere in the ordered exact-key history. Out-of-warm-up predecessors excluded; no intervening record bridged.",
+  "limitations": "Recorded start/end references only; no actual arrivals, availability, waiting, reservation success, abandonment, demand or replay. Shortfall is hypothetical pair-level max(0, threshold-gap), summarized, not cumulative.",
+  "ports": [
+    {
+      "recorded_port_key": "PORT-44003f10a1fb509e",
+      "jan_raw_starts": 43,
+      "feb_raw_starts": 45,
+      "jan_canonical_starts": 43,
+      "feb_canonical_starts": 45,
+      "observed_scope_records": 88,
+      "adjacent_opportunities": 45,
+      "no_predecessor": 0,
+      "valid_pairs": 45,
+      "excluded_pairs": 0,
+      "excluded_reasons": {},
+      "screen_blockers": [],
+      "coverage_pct": 100.0,
+      "median_minutes": 452.0,
+      "p90_minutes": 2030.2,
+      "thresholds": [
+        {
+          "threshold_minutes": 0,
+          "valid_pairs": 45,
+          "accommodating_pairs": 45,
+          "accommodating_pct": 100.0,
+          "mean_hypothetical_shortfall_minutes": 0.0
+        },
+        {
+          "threshold_minutes": 2,
+          "valid_pairs": 45,
+          "accommodating_pairs": 44,
+          "accommodating_pct": 97.777778,
+          "mean_hypothetical_shortfall_minutes": 0.022222
+        },
+        {
+          "threshold_minutes": 5,
+          "valid_pairs": 45,
+          "accommodating_pairs": 43,
+          "accommodating_pct": 95.555556,
+          "mean_hypothetical_shortfall_minutes": 0.155556
+        },
+        {
+          "threshold_minutes": 10,
+          "valid_pairs": 45,
+          "accommodating_pairs": 41,
+          "accommodating_pct": 91.111111,
+          "mean_hypothetical_shortfall_minutes": 0.533333
+        }
+      ]
+    },
+    {
+      "recorded_port_key": "PORT-a984f972ee361cca",
+      "jan_raw_starts": 49,
+      "feb_raw_starts": 54,
+      "jan_canonical_starts": 49,
+      "feb_canonical_starts": 54,
+      "observed_scope_records": 103,
+      "adjacent_opportunities": 54,
+      "no_predecessor": 0,
+      "valid_pairs": 54,
+      "excluded_pairs": 0,
+      "excluded_reasons": {},
+      "screen_blockers": [],
+      "coverage_pct": 100.0,
+      "median_minutes": 532.5,
+      "p90_minutes": 1279.7,
+      "thresholds": [
+        {
+          "threshold_minutes": 0,
+          "valid_pairs": 54,
+          "accommodating_pairs": 54,
+          "accommodating_pct": 100.0,
+          "mean_hypothetical_shortfall_minutes": 0.0
+        },
+        {
+          "threshold_minutes": 2,
+          "valid_pairs": 54,
+          "accommodating_pairs": 54,
+          "accommodating_pct": 100.0,
+          "mean_hypothetical_shortfall_minutes": 0.0
+        },
+        {
+          "threshold_minutes": 5,
+          "valid_pairs": 54,
+          "accommodating_pairs": 54,
+          "accommodating_pct": 100.0,
+          "mean_hypothetical_shortfall_minutes": 0.0
+        },
+        {
+          "threshold_minutes": 10,
+          "valid_pairs": 54,
+          "accommodating_pairs": 54,
+          "accommodating_pct": 100.0,
+          "mean_hypothetical_shortfall_minutes": 0.0
+        }
+      ]
+    },
+    {
+      "recorded_port_key": "PORT-28d0f94a5cfdc3aa",
+      "jan_raw_starts": 38,
+      "feb_raw_starts": 32,
+      "jan_canonical_starts": 38,
+      "feb_canonical_starts": 32,
+      "observed_scope_records": 70,
+      "adjacent_opportunities": 32,
+      "no_predecessor": 0,
+      "valid_pairs": 32,
+      "excluded_pairs": 0,
+      "excluded_reasons": {},
+      "screen_blockers": [],
+      "coverage_pct": 100.0,
+      "median_minutes": 946.5,
+      "p90_minutes": 2584.7,
+      "thresholds": [
+        {
+          "threshold_minutes": 0,
+          "valid_pairs": 32,
+          "accommodating_pairs": 32,
+          "accommodating_pct": 100.0,
+          "mean_hypothetical_shortfall_minutes": 0.0
+        },
+        {
+          "threshold_minutes": 2,
+          "valid_pairs": 32,
+          "accommodating_pairs": 32,
+          "accommodating_pct": 100.0,
+          "mean_hypothetical_shortfall_minutes": 0.0
+        },
+        {
+          "threshold_minutes": 5,
+          "valid_pairs": 32,
+          "accommodating_pairs": 32,
+          "accommodating_pct": 100.0,
+          "mean_hypothetical_shortfall_minutes": 0.0
+        },
+        {
+          "threshold_minutes": 10,
+          "valid_pairs": 32,
+          "accommodating_pairs": 32,
+          "accommodating_pct": 100.0,
+          "mean_hypothetical_shortfall_minutes": 0.0
+        }
+      ]
+    }
+  ]
+}

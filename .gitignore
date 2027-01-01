@@ -18,3 +18,11 @@ __pycache__/
 .DS_Store
 ~$*
 .~lock.*
+!powerbi/annual.csv
+!powerbi/daily.csv
+!powerbi/fees.csv
+!powerbi/gap_thresholds.csv
+!powerbi/hourly.csv
+!powerbi/monthly.csv
+!powerbi/quality.csv
+!powerbi/weekday.csv

@@ -1,0 +1,99 @@
+year,scope_key,scope_label,currency,fee_n,recorded_fee
+2011,ALL,All recorded sites,USD,1071,0.0
+2011,SITE-479e2d681e35ff1f,"528 High St, Palo Alto, California, 94301 [SITE-479e2d681e35ff1f]",USD,147,0.0
+2011,SITE-5e859c680bdd4d3f,"250 Hamilton Ave, Palo Alto, California, 94301 [SITE-5e859c680bdd4d3f]",USD,736,0.0
+2011,SITE-afe506b583f58a4b,"Bryant St, Palo Alto, California, 94301 [SITE-afe506b583f58a4b]",USD,188,0.0
+2012,ALL,All recorded sites,USD,5590,0.0
+2012,SITE-479e2d681e35ff1f,"528 High St, Palo Alto, California, 94301 [SITE-479e2d681e35ff1f]",USD,977,0.0
+2012,SITE-5e859c680bdd4d3f,"250 Hamilton Ave, Palo Alto, California, 94301 [SITE-5e859c680bdd4d3f]",USD,2388,0.0
+2012,SITE-afe506b583f58a4b,"Bryant St, Palo Alto, California, 94301 [SITE-afe506b583f58a4b]",USD,2225,0.0
+2013,ALL,All recorded sites,USD,9697,0.0
+2013,SITE-479e2d681e35ff1f,"528 High St, Palo Alto, California, 94301 [SITE-479e2d681e35ff1f]",USD,1830,0.0
+2013,SITE-5e859c680bdd4d3f,"250 Hamilton Ave, Palo Alto, California, 94301 [SITE-5e859c680bdd4d3f]",USD,3684,0.0
+2013,SITE-afe506b583f58a4b,"Bryant St, Palo Alto, California, 94301 [SITE-afe506b583f58a4b]",USD,4183,0.0
+2014,ALL,All recorded sites,EUR,1,
+2014,ALL,All recorded sites,USD,11707,0.0
+2014,SITE-479e2d681e35ff1f,"528 High St, Palo Alto, California, 94301 [SITE-479e2d681e35ff1f]",USD,2089,0.0
+2014,SITE-5e859c680bdd4d3f,"250 Hamilton Ave, Palo Alto, California, 94301 [SITE-5e859c680bdd4d3f]",USD,3944,0.0
+2014,SITE-6f05b509ac7be539,"3700 Middlefield Rd, Palo Alto, California, 94303 [SITE-6f05b509ac7be539]",USD,658,0.0
+2014,SITE-afe506b583f58a4b,"Bryant St, Palo Alto, California, 94301 [SITE-afe506b583f58a4b]",EUR,1,
+2014,SITE-afe506b583f58a4b,"Bryant St, Palo Alto, California, 94301 [SITE-afe506b583f58a4b]",USD,5016,0.0
+2015,ALL,All recorded sites,EUR,5,0.0
+2015,ALL,All recorded sites,MXN,2,
+2015,ALL,All recorded sites,USD,22812,0.0
+2015,SITE-0a3adf98782c05a5,"1520 Walnut Dr, Palo Alto, California, 94303 [SITE-0a3adf98782c05a5]",USD,2379,0.0
+2015,SITE-0d2298d7d36d1aee,"532 Webster St, Palo Alto, California, 94301 [SITE-0d2298d7d36d1aee]",USD,2248,0.0
+2015,SITE-479e2d681e35ff1f,"528 High St, Palo Alto, California, 94301 [SITE-479e2d681e35ff1f]",USD,3198,0.0
+2015,SITE-5e859c680bdd4d3f,"250 Hamilton Ave, Palo Alto, California, 94301 [SITE-5e859c680bdd4d3f]",EUR,1,
+2015,SITE-5e859c680bdd4d3f,"250 Hamilton Ave, Palo Alto, California, 94301 [SITE-5e859c680bdd4d3f]",USD,3972,0.0
+2015,SITE-6f05b509ac7be539,"3700 Middlefield Rd, Palo Alto, California, 94303 [SITE-6f05b509ac7be539]",USD,4315,0.0
+2015,SITE-8da8cf21f04a3719,"500-532 Webster St, Palo Alto, California, 94301 [SITE-8da8cf21f04a3719]",USD,367,0.0
+2015,SITE-afe506b583f58a4b,"Bryant St, Palo Alto, California, 94301 [SITE-afe506b583f58a4b]",EUR,4,
+2015,SITE-afe506b583f58a4b,"Bryant St, Palo Alto, California, 94301 [SITE-afe506b583f58a4b]",MXN,2,
+2015,SITE-afe506b583f58a4b,"Bryant St, Palo Alto, California, 94301 [SITE-afe506b583f58a4b]",USD,4994,0.0
+2015,SITE-b82651e1b0b29a9f,"1514 Walnut Dr, Palo Alto, California, 94303 [SITE-b82651e1b0b29a9f]",USD,1339,0.0
+2016,ALL,All recorded sites,USD,46897,0.0
+2016,SITE-0a3adf98782c05a5,"1520 Walnut Dr, Palo Alto, California, 94303 [SITE-0a3adf98782c05a5]",USD,1459,0.0
+2016,SITE-0d2298d7d36d1aee,"532 Webster St, Palo Alto, California, 94301 [SITE-0d2298d7d36d1aee]",USD,6896,0.0
+2016,SITE-1495f5ba85f1b736,"445 Bryant St, Palo Alto, California, 94301 [SITE-1495f5ba85f1b736]",USD,1587,0.0
+2016,SITE-2e5ef99b0242372a,"520 Webster St, Palo Alto, California, 94301 [SITE-2e5ef99b0242372a]",USD,3232,0.0
+2016,SITE-479e2d681e35ff1f,"528 High St, Palo Alto, California, 94301 [SITE-479e2d681e35ff1f]",USD,5056,0.0
+2016,SITE-5e859c680bdd4d3f,"250 Hamilton Ave, Palo Alto, California, 94301 [SITE-5e859c680bdd4d3f]",USD,5678,0.0
+2016,SITE-625402f3607228d5,"1213 Newell Rd, Palo Alto, California, 94303 [SITE-625402f3607228d5]",USD,2836,0.0
+2016,SITE-6f05b509ac7be539,"3700 Middlefield Rd, Palo Alto, California, 94303 [SITE-6f05b509ac7be539]",USD,6974,0.0
+2016,SITE-afe506b583f58a4b,"Bryant St, Palo Alto, California, 94301 [SITE-afe506b583f58a4b]",USD,3772,0.0
+2016,SITE-aff802815128d888,"275 Cambridge Ave, Palo Alto, California, 94306 [SITE-aff802815128d888]",USD,2788,0.0
+2016,SITE-b82651e1b0b29a9f,"1514 Walnut Dr, Palo Alto, California, 94303 [SITE-b82651e1b0b29a9f]",USD,830,0.0
+2016,SITE-daba64a86ec1beda,"400 Cambridge Ave, Palo Alto, California, 94306 [SITE-daba64a86ec1beda]",USD,5789,0.0
+2017,ALL,All recorded sites,CAD,1,
+2017,ALL,All recorded sites,EUR,2,
+2017,ALL,All recorded sites,MXN,3,
+2017,ALL,All recorded sites,USD,48721,32430.81
+2017,SITE-0d2298d7d36d1aee,"532 Webster St, Palo Alto, California, 94301 [SITE-0d2298d7d36d1aee]",USD,2828,0.0
+2017,SITE-1495f5ba85f1b736,"445 Bryant St, Palo Alto, California, 94301 [SITE-1495f5ba85f1b736]",MXN,2,
+2017,SITE-1495f5ba85f1b736,"445 Bryant St, Palo Alto, California, 94301 [SITE-1495f5ba85f1b736]",USD,4962,6605.11
+2017,SITE-2e5ef99b0242372a,"520 Webster St, Palo Alto, California, 94301 [SITE-2e5ef99b0242372a]",CAD,1,
+2017,SITE-2e5ef99b0242372a,"520 Webster St, Palo Alto, California, 94301 [SITE-2e5ef99b0242372a]",USD,5833,6370.64
+2017,SITE-3e6ee11fdd4c777e,"533 Cowper St, Palo Alto, California, 94301 [SITE-3e6ee11fdd4c777e]",USD,11,0.0
+2017,SITE-41f81675e9d31ddf,"520 Cowper St, Palo Alto, California, 94301 [SITE-41f81675e9d31ddf]",USD,19,0.0
+2017,SITE-479e2d681e35ff1f,"528 High St, Palo Alto, California, 94301 [SITE-479e2d681e35ff1f]",USD,6806,4305.61
+2017,SITE-5e859c680bdd4d3f,"250 Hamilton Ave, Palo Alto, California, 94301 [SITE-5e859c680bdd4d3f]",USD,5240,3768.76
+2017,SITE-625402f3607228d5,"1213 Newell Rd, Palo Alto, California, 94303 [SITE-625402f3607228d5]",USD,4345,2040.43
+2017,SITE-6f05b509ac7be539,"3700 Middlefield Rd, Palo Alto, California, 94303 [SITE-6f05b509ac7be539]",EUR,2,
+2017,SITE-6f05b509ac7be539,"3700 Middlefield Rd, Palo Alto, California, 94303 [SITE-6f05b509ac7be539]",MXN,1,
+2017,SITE-6f05b509ac7be539,"3700 Middlefield Rd, Palo Alto, California, 94303 [SITE-6f05b509ac7be539]",USD,6335,3097.62
+2017,SITE-8e28ded6a70c4440,"528 High St., Palo Alto, California, 94301 [SITE-8e28ded6a70c4440]",USD,872,1087.63
+2017,SITE-9fdb88adfa87e2b2,"528 high st, Palo Alto, California, 94301 [SITE-9fdb88adfa87e2b2]",USD,1179,0.0
+2017,SITE-afe506b583f58a4b,"Bryant St, Palo Alto, California, 94301 [SITE-afe506b583f58a4b]",USD,1663,0.0
+2017,SITE-aff802815128d888,"275 Cambridge Ave, Palo Alto, California, 94306 [SITE-aff802815128d888]",USD,2813,1940.21
+2017,SITE-daba64a86ec1beda,"400 Cambridge Ave, Palo Alto, California, 94306 [SITE-daba64a86ec1beda]",USD,5815,3214.80
+2018,ALL,All recorded sites,USD,42764,92029.22
+2018,SITE-1495f5ba85f1b736,"445 Bryant St, Palo Alto, California, 94301 [SITE-1495f5ba85f1b736]",USD,7620,17421.24
+2018,SITE-2e5ef99b0242372a,"520 Webster St, Palo Alto, California, 94301 [SITE-2e5ef99b0242372a]",USD,6871,15686.20
+2018,SITE-479e2d681e35ff1f,"528 High St, Palo Alto, California, 94301 [SITE-479e2d681e35ff1f]",USD,6725,15205.55
+2018,SITE-5e859c680bdd4d3f,"250 Hamilton Ave, Palo Alto, California, 94301 [SITE-5e859c680bdd4d3f]",USD,4973,9805.38
+2018,SITE-625402f3607228d5,"1213 Newell Rd, Palo Alto, California, 94303 [SITE-625402f3607228d5]",USD,1941,4370.04
+2018,SITE-6f05b509ac7be539,"3700 Middlefield Rd, Palo Alto, California, 94303 [SITE-6f05b509ac7be539]",USD,4082,7684.68
+2018,SITE-73ba32b9514d7303,"475 Cambridge Ave, Palo Alto, California, 94306 [SITE-73ba32b9514d7303]",USD,5880,10772.74
+2018,SITE-aff802815128d888,"275 Cambridge Ave, Palo Alto, California, 94306 [SITE-aff802815128d888]",USD,3661,9307.51
+2018,SITE-daba64a86ec1beda,"400 Cambridge Ave, Palo Alto, California, 94306 [SITE-daba64a86ec1beda]",USD,1011,1775.88
+2019,ALL,All recorded sites,USD,47731,110392.56
+2019,SITE-1495f5ba85f1b736,"445 Bryant St, Palo Alto, California, 94301 [SITE-1495f5ba85f1b736]",USD,7664,18611.55
+2019,SITE-2e5ef99b0242372a,"520 Webster St, Palo Alto, California, 94301 [SITE-2e5ef99b0242372a]",USD,6545,17273.90
+2019,SITE-479e2d681e35ff1f,"528 High St, Palo Alto, California, 94301 [SITE-479e2d681e35ff1f]",USD,7644,18328.76
+2019,SITE-5e859c680bdd4d3f,"250 Hamilton Ave, Palo Alto, California, 94301 [SITE-5e859c680bdd4d3f]",USD,5170,10154.95
+2019,SITE-625402f3607228d5,"1213 Newell Rd, Palo Alto, California, 94303 [SITE-625402f3607228d5]",USD,2395,6419.12
+2019,SITE-6f05b509ac7be539,"3700 Middlefield Rd, Palo Alto, California, 94303 [SITE-6f05b509ac7be539]",USD,3722,7715.20
+2019,SITE-73ba32b9514d7303,"475 Cambridge Ave, Palo Alto, California, 94306 [SITE-73ba32b9514d7303]",USD,9411,18313.52
+2019,SITE-aff802815128d888,"275 Cambridge Ave, Palo Alto, California, 94306 [SITE-aff802815128d888]",USD,5180,13575.56
+2020,ALL,All recorded sites,USD,20093,49697.46
+2020,SITE-1495f5ba85f1b736,"445 Bryant St, Palo Alto, California, 94301 [SITE-1495f5ba85f1b736]",USD,2469,6469.61
+2020,SITE-2e123ee792b01b4e,"350 Sherman Ave, Palo Alto, California, 94306 [SITE-2e123ee792b01b4e]",USD,34,108.37
+2020,SITE-2e5ef99b0242372a,"520 Webster St, Palo Alto, California, 94301 [SITE-2e5ef99b0242372a]",USD,2646,8129.71
+2020,SITE-479e2d681e35ff1f,"528 High St, Palo Alto, California, 94301 [SITE-479e2d681e35ff1f]",USD,3048,7554.16
+2020,SITE-5e859c680bdd4d3f,"250 Hamilton Ave, Palo Alto, California, 94301 [SITE-5e859c680bdd4d3f]",USD,2035,4952.58
+2020,SITE-625402f3607228d5,"1213 Newell Rd, Palo Alto, California, 94303 [SITE-625402f3607228d5]",USD,702,2048.59
+2020,SITE-6f05b509ac7be539,"3700 Middlefield Rd, Palo Alto, California, 94303 [SITE-6f05b509ac7be539]",USD,1962,4635.44
+2020,SITE-73ba32b9514d7303,"475 Cambridge Ave, Palo Alto, California, 94306 [SITE-73ba32b9514d7303]",USD,4938,9449.17
+2020,SITE-aff802815128d888,"275 Cambridge Ave, Palo Alto, California, 94306 [SITE-aff802815128d888]",USD,2254,6330.17
+2020,SITE-e441a13772ddf08c,"358 Sherman Ave, Palo Alto, California, 94306 [SITE-e441a13772ddf08c]",USD,5,19.66

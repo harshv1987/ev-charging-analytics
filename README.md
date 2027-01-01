@@ -1,8 +1,25 @@
 # EV charging analytics | Palo Alto, California
 
-**When do charging sessions start, and where should operations teams investigate first?** This historical analysis covers July 2011 through December 2020, with a closer look at 2019. It connects a reproducible PostgreSQL pipeline to an Excel dashboard and a business briefing.
+**When do charging sessions start, and where should operations teams investigate first?** This historical analysis covers July 2011 through December 2020, with a closer look at 2019. It connects a reproducible PostgreSQL pipeline to an interactive browser dashboard, an Excel workbook and a business briefing.
 
 [Read the findings](results/Business_Report.md) · [Excel dashboard](results/EV_Charging_Dashboard.xlsx) · [PowerPoint briefing](results/EV_Charging_Analytics_Presentation.pptx) · [Word report](results/Business_Report.docx)
+
+## Interactive dashboard
+
+Open [dashboard/index.html](dashboard/index.html) locally in Chrome after cloning. All charts run in the browser using embedded aggregates. No database connection or sign-in is needed.
+
+[![Overview with the monthly profile and ranked charging locations](docs/screenshots/overview.png)](docs/screenshots/overview.png)
+
+| [2019 patterns](docs/screenshots/patterns.png) | [Recorded gaps](docs/screenshots/gap.png) | [Data quality](docs/screenshots/quality.png) |
+| --- | --- | --- |
+| ![Hourly, weekday and daily starts](docs/screenshots/patterns.png) | ![Recorded gap thresholds](docs/screenshots/gap.png) | ![Eligibility by measure](docs/screenshots/quality.png) |
+
+- **Overview** — Choose a year, location and currency. Click a ranked location to drill down. Switch between starts and kWh, then reset to 2019, all locations and USD.
+- **2019 patterns** — Hover over the all-site charts to compare hours, weekdays and calendar dates. These charts stay fixed when overview filters change.
+- **Recorded gaps** — Compare 0, 2, 5 and 10 minutes across three recorded keys. A gap between records cannot confirm that a port was available.
+- **Data quality** — Select a period to inspect eligible and excluded counts for each metric. The four top cards always describe the full dataset.
+
+**Power BI build kit** · [Import instructions](powerbi/POWER_BI_BUILD_GUIDE.md) · [DAX measures](powerbi/Measures.dax) · [Report theme](powerbi/EV_Analytics_Theme.json). The browser dashboard runs independently of Power BI. The kit contains eight aggregate tables for building a separate private report.
 
 ![Eligible charging starts by Pacific hour in 2019](results/charts/04_2019_hourly.png)
 
@@ -54,6 +71,17 @@ Generated files stay under `private/runs/pa05.*/portfolio_results/`. The checked
 ```bash
 "$PG_BIN_DIR/pg_ctl" -D "$PWD/private/postgres/data" -m fast -w stop
 ```
+
+### Verify the dashboard
+
+The [release comparison](powerbi/dashboard_validation.json) covers 1,431 rows from six PostgreSQL exports, 132 eligibility rows and 12 threshold summaries. Checks compare decimal values and preserve blanks. After the local pipeline completes, run the following from the repository root.
+
+```bash
+python3 dashboard-src/reconcile.py private/runs/pa05.*/portfolio_results
+node dashboard-src/check_dashboard_logic.js dashboard/index.html
+```
+
+To rebuild the page from the checked-in aggregate JSON and HTML template, run `python3 dashboard-src/render.py`. The optional [Chrome test](dashboard-src/chrome-test.cjs) requires Playwright and Chrome and refreshes the four screenshots. The [aggregate builder](dashboard-src/build_aggregates.py) requires private staging and the pinned analysis environment. Use a separate private output folder and reconcile before replacing any published outputs.
 
 ## Data source and privacy
 

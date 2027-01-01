@@ -1,0 +1,80 @@
+// Create each measure separately in the semantic model.
+Recorded Starts =
+IF(HASONEVALUE(Annual[scope_key]), SUM(Annual[starts]))
+
+Reported Energy kWh =
+IF(
+    HASONEVALUE(Annual[scope_key]) &&
+    COUNTROWS(Annual) = COUNT(Annual[energy_kwh]),
+    SUM(Annual[energy_kwh])
+)
+
+Mean Reported Total Duration Min =
+IF(
+    HASONEVALUE(Annual[scope_key]) &&
+    COUNTROWS(Annual) = COUNT(Annual[reported_seconds]),
+    DIVIDE(SUM(Annual[reported_seconds]), SUM(Annual[reported_n]) * 60)
+)
+
+Mean Active Charging Min =
+IF(
+    HASONEVALUE(Annual[scope_key]) &&
+    COUNTROWS(Annual) = COUNT(Annual[active_seconds]),
+    DIVIDE(SUM(Annual[active_seconds]), SUM(Annual[active_n]) * 60)
+)
+
+Mean Timestamp Duration Min =
+IF(
+    HASONEVALUE(Annual[scope_key]) &&
+    COUNTROWS(Annual) = COUNT(Annual[timestamp_seconds]),
+    DIVIDE(SUM(Annual[timestamp_seconds]), SUM(Annual[timestamp_n]) * 60)
+)
+
+Recorded Fees =
+IF(
+    HASONEVALUE(Fees[scope_key]) &&
+    HASONEVALUE(Fees[currency]) &&
+    COUNTROWS(Fees) = COUNT(Fees[recorded_fee]),
+    SUM(Fees[recorded_fee])
+)
+
+Monthly Recorded Starts =
+IF(HASONEVALUE(Monthly[scope_key]), SUM(Monthly[starts]))
+
+Monthly Reported Energy =
+IF(
+    HASONEVALUE(Monthly[scope_key]) &&
+    COUNTROWS(Monthly) = COUNT(Monthly[energy_kwh]),
+    SUM(Monthly[energy_kwh])
+)
+
+Gaps Accommodating Threshold Pct =
+IF(
+    HASONEVALUE(Gap[recorded_port_key]) &&
+    HASONEVALUE(Gap[threshold_minutes]),
+    DIVIDE(SELECTEDVALUE(Gap[accommodating_pairs]), SELECTEDVALUE(Gap[valid_pairs]))
+)
+
+Quality Coverage =
+IF(
+    HASONEVALUE(Quality[period]) && HASONEVALUE(Quality[metric]),
+    DIVIDE(SELECTEDVALUE(Quality[eligible]), SELECTEDVALUE(Quality[raw]))
+)
+
+Gaps Valid Pairs =
+IF(
+    HASONEVALUE(Gap[recorded_port_key]) && HASONEVALUE(Gap[threshold_minutes]),
+    SELECTEDVALUE(Gap[valid_pairs])
+)
+
+Mean Hypothetical Shortfall Min =
+IF(
+    HASONEVALUE(Gap[recorded_port_key]) && HASONEVALUE(Gap[threshold_minutes]),
+    SELECTEDVALUE(Gap[mean_hypothetical_shortfall_minutes])
+)
+
+Hourly Starts = SUM(Hourly[starts])
+
+Weekday Starts = SUM(Weekday[starts])
+
+Daily Starts = SUM(Daily[starts])

@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "staging_sha256": "f0f8b59bf3e58004bb604967ccb1af67dacf85e0b783e9bce8cc240e675a8486",
+  "raw": 259415,
+  "canonical": 259411,
+  "base": 259106,
+  "PA04_global_and_annual_counts_matched": 132,
+  "annual_monthly_exact_before_suppression": true,
+  "2019_reported_Codex_KPIs_matched": true,
+  "gap_status": "DESCRIPTIVE_ONLY",
+  "scope": "Independent Python reproduction of reviewed SQL logic from approved staging. No local Mac database accessed; not a new PA05 ingestion.",
+  "files": {
+    "hourly.csv": "74fff254da65396c29d50052bd9a74723facea87579f12b49f9ce564d322e46d",
+    "quality.csv": "42152f9976dd4bb55437f17c3c546670a84d949ee0691adc6a1cec49f9fd3334",
+    "weekday.csv": "03c556b70bec880373d86120b928accc64d2b5aba70f0b1c0b5ea73b38b8ccf3",
+    "monthly.csv": "6f5f9eff4a755c4c11cea105c060fcd13c4c65a21799bc7bc8132068e4d7cf5e",
+    "fees.csv": "d4eb8f435ae7ed024baef961213a9ada38d421cda7f90b04b0237c8ebef00596",
+    "annual.csv": "d9fcb989dc2210e94d554404a78a8ed4b05713d5e6335a8b13ed94e53272f761",
+    "gap_thresholds.csv": "e80a484993fe3d0c88221b7528d0aa16532aabe50fe7d405f144181cc0000bfd",
+    "daily.csv": "7f5fb57eab6a20d14e2609b78c3eeca2da020c8e05c4ef7b29e69f5699b2a095"
+  },
+  "dashboard_logic_test": "PASS in Chrome 159 and Node. See dashboard-src/chrome-test.cjs.",
+  "native_power_bi_status": "Not executed; import kit only",
+  "release_comparison": "PASS against completed PostgreSQL exports and PA-04 counts. All 1575 aggregate rows matched including the threshold breakdown."
+}

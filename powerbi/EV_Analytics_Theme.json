@@ -1,0 +1,7 @@
+{
+  "name": "Palo Alto EV Analytics",
+  "dataColors": ["#027D72","#229B8E","#D8A24E","#102B3C","#667B86","#B8EECE","#6995A7","#A2BBAE"],
+  "background": "#F2F6F7",
+  "foreground": "#173348",
+  "tableAccent": "#027D72"
+}
