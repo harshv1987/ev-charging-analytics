@@ -1,0 +1,8 @@
+# Supporting libraries for the requested Python/Excel/Word/PPT outputs.
+# Isolated from reviewed PA-04 and PA-05 dependencies.
+pandas==2.2.3
+matplotlib==3.10.8
+XlsxWriter==3.3.5
+python-docx==1.2.0
+python-pptx==1.0.2
+tzdata==2026.6

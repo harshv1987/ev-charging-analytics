@@ -1,0 +1,15 @@
+{
+  "status": "INGESTION_PENDING_INDEPENDENT_REVIEW",
+  "rows": 259415,
+  "canonical": 259411,
+  "base": 259106,
+  "source_sha256_before_after": "e65f5f5d3861cdd6bf3da2de97aabe590d7708e001db1532202eec52081ba82c",
+  "staging_sha256_before_after": "f0f8b59bf3e58004bb604967ccb1af67dacf85e0b783e9bce8cc240e675a8486",
+  "pa04_all_12_metrics_and_years_equal": true,
+  "primary_key_repeat_rejected_23505": true,
+  "sql_before_after_equal": true,
+  "schema_81_fields_verified": true,
+  "all_fields_equal": true,
+  "exact_decimal_cells_checked": 2594150,
+  "fields_per_row": 81
+}

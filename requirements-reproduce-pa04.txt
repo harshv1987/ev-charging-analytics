@@ -1,0 +1,6 @@
+# Exact previously executed PA-04 pins; do not substitute versions.
+pandas==2.2.3
+numpy==2.6.0
+python-dateutil==4.0.0
+pytz==2026.6
+tzdata==2026.6

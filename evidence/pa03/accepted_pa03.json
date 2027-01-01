@@ -1,0 +1,2730 @@
+{
+  "action": "CR-01-PA-03",
+  "status": "READ_ONLY_PROPOSAL_DIAGNOSTICS_NOT_APPROVAL",
+  "sha256_before": "e65f5f5d3861cdd6bf3da2de97aabe590d7708e001db1532202eec52081ba82c",
+  "sha256_after": "e65f5f5d3861cdd6bf3da2de97aabe590d7708e001db1532202eec52081ba82c",
+  "rows": 259415,
+  "columns": 33,
+  "boundary_scalar_comparison": {
+    "jan": {
+      "vector": 3897,
+      "scalar": 3897,
+      "membership_disagreements": 0
+    },
+    "feb": {
+      "vector": 3747,
+      "scalar": 3747,
+      "membership_disagreements": 0
+    },
+    "carry": {
+      "vector": 5,
+      "scalar": 5,
+      "membership_disagreements": 0
+    },
+    "prebuffer": {
+      "vector": 0,
+      "scalar": 0,
+      "membership_disagreements": 0
+    },
+    "unresolved": {
+      "vector": 40,
+      "scalar": 40,
+      "membership_disagreements": 0
+    },
+    "unresolved_start": {
+      "vector": 0,
+      "scalar": 0,
+      "membership_disagreements": 0
+    }
+  },
+  "boundary_union": 7689,
+  "target_site_key": "SITE-aff802815128d888",
+  "target_results": {
+    "PORT-d08f08a59ab5ea4c": {
+      "jan_raw_starts": 30,
+      "feb_raw_starts": 33,
+      "scope_rows_all_sites_exact_key": 63,
+      "scope_rows_other_site": 0,
+      "whole_history_exact_key_rows": 818,
+      "missing_start_all_history": 0,
+      "unresolved_scope_intervals": 0,
+      "prior_carry": 0,
+      "prebuffer": 0,
+      "jan_cross_feb": 0,
+      "feb_cross_mar": 0,
+      "duration_gt60_scope": 0,
+      "duration_gt120_scope": 0,
+      "scope_overlap_member_records": 0,
+      "scope_tied_start_records": 0,
+      "connector_class_stable": true,
+      "reverse_identifiers": {
+        "EVSE ID": {
+          "distinct": 1,
+          "blank_scope_rows": 0,
+          "associations": [
+            {
+              "equipment_id_pseudonym": "ID-a1e53166ef0c2d95",
+              "all_history": {
+                "records": 2226,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-d08f08a59ab5ea4c",
+                  "PORT-d7e3a547b994ed0f"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-786774a596490a82"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 1408
+              },
+              "boundary_scope": {
+                "records": 164,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-d08f08a59ab5ea4c",
+                  "PORT-d7e3a547b994ed0f"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-786774a596490a82"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 101
+              },
+              "january_starts": {
+                "records": 72,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-d08f08a59ab5ea4c",
+                  "PORT-d7e3a547b994ed0f"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-786774a596490a82"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 42
+              },
+              "february_starts": {
+                "records": 92,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-d08f08a59ab5ea4c",
+                  "PORT-d7e3a547b994ed0f"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-786774a596490a82"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 59
+              }
+            }
+          ]
+        },
+        "System S/N": {
+          "distinct": 1,
+          "blank_scope_rows": 0,
+          "associations": [
+            {
+              "equipment_id_pseudonym": "ID-d500549ad78574b8",
+              "all_history": {
+                "records": 6968,
+                "macs": 4,
+                "mac_port_keys": 8,
+                "site_tuples": 2,
+                "port_key_pseudonyms": [
+                  "PORT-4d78d235950d18ee",
+                  "PORT-61b9384705f74f90",
+                  "PORT-65c8bf33403dc140",
+                  "PORT-c0fdb5f3f37a96ea",
+                  "PORT-d08f08a59ab5ea4c",
+                  "PORT-d7e3a547b994ed0f",
+                  "PORT-da9ad615c522b019",
+                  "PORT-ff4936661508aa0e"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-113d3dcd19a34c7e",
+                  "HW-3d3deb7c616d46fc",
+                  "HW-54510570eeb65446",
+                  "HW-786774a596490a82"
+                ],
+                "other_mac_records": 4931,
+                "other_port_same_mac_records": 1279
+              },
+              "boundary_scope": {
+                "records": 473,
+                "macs": 2,
+                "mac_port_keys": 4,
+                "site_tuples": 2,
+                "port_key_pseudonyms": [
+                  "PORT-c0fdb5f3f37a96ea",
+                  "PORT-d08f08a59ab5ea4c",
+                  "PORT-d7e3a547b994ed0f",
+                  "PORT-da9ad615c522b019"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-54510570eeb65446",
+                  "HW-786774a596490a82"
+                ],
+                "other_mac_records": 309,
+                "other_port_same_mac_records": 101
+              },
+              "january_starts": {
+                "records": 232,
+                "macs": 2,
+                "mac_port_keys": 4,
+                "site_tuples": 2,
+                "port_key_pseudonyms": [
+                  "PORT-c0fdb5f3f37a96ea",
+                  "PORT-d08f08a59ab5ea4c",
+                  "PORT-d7e3a547b994ed0f",
+                  "PORT-da9ad615c522b019"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-54510570eeb65446",
+                  "HW-786774a596490a82"
+                ],
+                "other_mac_records": 160,
+                "other_port_same_mac_records": 42
+              },
+              "february_starts": {
+                "records": 241,
+                "macs": 2,
+                "mac_port_keys": 4,
+                "site_tuples": 2,
+                "port_key_pseudonyms": [
+                  "PORT-c0fdb5f3f37a96ea",
+                  "PORT-d08f08a59ab5ea4c",
+                  "PORT-d7e3a547b994ed0f",
+                  "PORT-da9ad615c522b019"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-54510570eeb65446",
+                  "HW-786774a596490a82"
+                ],
+                "other_mac_records": 149,
+                "other_port_same_mac_records": 59
+              }
+            }
+          ]
+        }
+      },
+      "max_observed_coordinate_span_metres": 0.0,
+      "scope_issue_counts": {
+        "exact_duplicate_group": 0,
+        "exact_duplicate_extra": 0,
+        "repeated_composite_members": 0,
+        "repeated_event_id_members": 62,
+        "repeated_resolved_interval_members": 0,
+        "missing_event_id": 0,
+        "unresolved_start": 0,
+        "unresolved_end": 0,
+        "unknown_start_zone": 0,
+        "unknown_end_zone": 0,
+        "numeric_like_end": 0,
+        "zone_conflict": 0,
+        "nonpositive_elapsed": 0,
+        "end_before_start": 0,
+        "end_equal_start": 0,
+        "invalid_total_duration": 0,
+        "invalid_charging_duration": 0,
+        "charging_exceeds_total": 0,
+        "invalid_reported_duration": 0,
+        "duration_difference_gt60": 0,
+        "duration_difference_gt120": 0,
+        "missing_site": 0,
+        "invalid_hardware": 0,
+        "missing_connector": 0,
+        "missing_station_label": 0,
+        "invalid_coordinates": 0,
+        "blank_evse_id": 0,
+        "blank_serial": 0,
+        "invalid_energy": 0,
+        "zero_energy": 0,
+        "invalid_fee_or_negative": 0,
+        "missing_currency": 0,
+        "invalid_ghg": 0,
+        "invalid_gasoline": 0
+      },
+      "jan_record_eligibility": {
+        "descriptive_month": {
+          "raw": 30,
+          "eligible": 30,
+          "excluded": 0
+        },
+        "descriptive_location": {
+          "raw": 30,
+          "eligible": 30,
+          "excluded": 0
+        },
+        "energy": {
+          "raw": 30,
+          "eligible": 30,
+          "excluded": 0
+        },
+        "reported_duration": {
+          "raw": 30,
+          "eligible": 30,
+          "excluded": 0
+        },
+        "timestamp_duration": {
+          "raw": 30,
+          "eligible": 30,
+          "excluded": 0
+        },
+        "fee_by_currency": {
+          "raw": 30,
+          "eligible": 30,
+          "excluded": 0
+        },
+        "reported_ghg": {
+          "raw": 30,
+          "eligible": 30,
+          "excluded": 0
+        },
+        "reported_gasoline": {
+          "raw": 30,
+          "eligible": 30,
+          "excluded": 0
+        },
+        "gap_record_prerequisite": {
+          "raw": 30,
+          "eligible": 30,
+          "excluded": 0
+        },
+        "replay_record_prerequisite": {
+          "raw": 30,
+          "eligible": 30,
+          "excluded": 0
+        },
+        "energy_by_location": {
+          "raw": 30,
+          "eligible": 30,
+          "excluded": 0
+        }
+      },
+      "feb_record_eligibility": {
+        "descriptive_month": {
+          "raw": 33,
+          "eligible": 33,
+          "excluded": 0
+        },
+        "descriptive_location": {
+          "raw": 33,
+          "eligible": 33,
+          "excluded": 0
+        },
+        "energy": {
+          "raw": 33,
+          "eligible": 33,
+          "excluded": 0
+        },
+        "reported_duration": {
+          "raw": 33,
+          "eligible": 33,
+          "excluded": 0
+        },
+        "timestamp_duration": {
+          "raw": 33,
+          "eligible": 33,
+          "excluded": 0
+        },
+        "fee_by_currency": {
+          "raw": 33,
+          "eligible": 33,
+          "excluded": 0
+        },
+        "reported_ghg": {
+          "raw": 33,
+          "eligible": 33,
+          "excluded": 0
+        },
+        "reported_gasoline": {
+          "raw": 33,
+          "eligible": 33,
+          "excluded": 0
+        },
+        "gap_record_prerequisite": {
+          "raw": 33,
+          "eligible": 33,
+          "excluded": 0
+        },
+        "replay_record_prerequisite": {
+          "raw": 33,
+          "eligible": 33,
+          "excluded": 0
+        },
+        "energy_by_location": {
+          "raw": 33,
+          "eligible": 33,
+          "excluded": 0
+        }
+      },
+      "feb_adjacent_pair_opportunities": 33,
+      "feb_provisional_eligible_adjacent_pairs": 0,
+      "feb_excluded_pair_opportunities": 33,
+      "provisional_replay_port_screen_blockers": [
+        "reverse_identity_review_required"
+      ],
+      "provisional_replay_eligible_starts": {
+        "jan": 0,
+        "feb": 0
+      }
+    },
+    "PORT-d7e3a547b994ed0f": {
+      "jan_raw_starts": 42,
+      "feb_raw_starts": 59,
+      "scope_rows_all_sites_exact_key": 101,
+      "scope_rows_other_site": 0,
+      "whole_history_exact_key_rows": 1408,
+      "missing_start_all_history": 0,
+      "unresolved_scope_intervals": 0,
+      "prior_carry": 0,
+      "prebuffer": 0,
+      "jan_cross_feb": 0,
+      "feb_cross_mar": 0,
+      "duration_gt60_scope": 0,
+      "duration_gt120_scope": 0,
+      "scope_overlap_member_records": 0,
+      "scope_tied_start_records": 0,
+      "connector_class_stable": true,
+      "reverse_identifiers": {
+        "EVSE ID": {
+          "distinct": 1,
+          "blank_scope_rows": 0,
+          "associations": [
+            {
+              "equipment_id_pseudonym": "ID-a1e53166ef0c2d95",
+              "all_history": {
+                "records": 2226,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-d08f08a59ab5ea4c",
+                  "PORT-d7e3a547b994ed0f"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-786774a596490a82"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 818
+              },
+              "boundary_scope": {
+                "records": 164,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-d08f08a59ab5ea4c",
+                  "PORT-d7e3a547b994ed0f"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-786774a596490a82"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 63
+              },
+              "january_starts": {
+                "records": 72,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-d08f08a59ab5ea4c",
+                  "PORT-d7e3a547b994ed0f"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-786774a596490a82"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 30
+              },
+              "february_starts": {
+                "records": 92,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-d08f08a59ab5ea4c",
+                  "PORT-d7e3a547b994ed0f"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-786774a596490a82"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 33
+              }
+            }
+          ]
+        },
+        "System S/N": {
+          "distinct": 1,
+          "blank_scope_rows": 0,
+          "associations": [
+            {
+              "equipment_id_pseudonym": "ID-d500549ad78574b8",
+              "all_history": {
+                "records": 6968,
+                "macs": 4,
+                "mac_port_keys": 8,
+                "site_tuples": 2,
+                "port_key_pseudonyms": [
+                  "PORT-4d78d235950d18ee",
+                  "PORT-61b9384705f74f90",
+                  "PORT-65c8bf33403dc140",
+                  "PORT-c0fdb5f3f37a96ea",
+                  "PORT-d08f08a59ab5ea4c",
+                  "PORT-d7e3a547b994ed0f",
+                  "PORT-da9ad615c522b019",
+                  "PORT-ff4936661508aa0e"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-113d3dcd19a34c7e",
+                  "HW-3d3deb7c616d46fc",
+                  "HW-54510570eeb65446",
+                  "HW-786774a596490a82"
+                ],
+                "other_mac_records": 4931,
+                "other_port_same_mac_records": 758
+              },
+              "boundary_scope": {
+                "records": 473,
+                "macs": 2,
+                "mac_port_keys": 4,
+                "site_tuples": 2,
+                "port_key_pseudonyms": [
+                  "PORT-c0fdb5f3f37a96ea",
+                  "PORT-d08f08a59ab5ea4c",
+                  "PORT-d7e3a547b994ed0f",
+                  "PORT-da9ad615c522b019"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-54510570eeb65446",
+                  "HW-786774a596490a82"
+                ],
+                "other_mac_records": 309,
+                "other_port_same_mac_records": 63
+              },
+              "january_starts": {
+                "records": 232,
+                "macs": 2,
+                "mac_port_keys": 4,
+                "site_tuples": 2,
+                "port_key_pseudonyms": [
+                  "PORT-c0fdb5f3f37a96ea",
+                  "PORT-d08f08a59ab5ea4c",
+                  "PORT-d7e3a547b994ed0f",
+                  "PORT-da9ad615c522b019"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-54510570eeb65446",
+                  "HW-786774a596490a82"
+                ],
+                "other_mac_records": 160,
+                "other_port_same_mac_records": 30
+              },
+              "february_starts": {
+                "records": 241,
+                "macs": 2,
+                "mac_port_keys": 4,
+                "site_tuples": 2,
+                "port_key_pseudonyms": [
+                  "PORT-c0fdb5f3f37a96ea",
+                  "PORT-d08f08a59ab5ea4c",
+                  "PORT-d7e3a547b994ed0f",
+                  "PORT-da9ad615c522b019"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-54510570eeb65446",
+                  "HW-786774a596490a82"
+                ],
+                "other_mac_records": 149,
+                "other_port_same_mac_records": 33
+              }
+            }
+          ]
+        }
+      },
+      "max_observed_coordinate_span_metres": 0.0,
+      "scope_issue_counts": {
+        "exact_duplicate_group": 0,
+        "exact_duplicate_extra": 0,
+        "repeated_composite_members": 0,
+        "repeated_event_id_members": 91,
+        "repeated_resolved_interval_members": 0,
+        "missing_event_id": 0,
+        "unresolved_start": 0,
+        "unresolved_end": 0,
+        "unknown_start_zone": 0,
+        "unknown_end_zone": 0,
+        "numeric_like_end": 0,
+        "zone_conflict": 0,
+        "nonpositive_elapsed": 0,
+        "end_before_start": 0,
+        "end_equal_start": 0,
+        "invalid_total_duration": 0,
+        "invalid_charging_duration": 0,
+        "charging_exceeds_total": 0,
+        "invalid_reported_duration": 0,
+        "duration_difference_gt60": 0,
+        "duration_difference_gt120": 0,
+        "missing_site": 0,
+        "invalid_hardware": 0,
+        "missing_connector": 0,
+        "missing_station_label": 0,
+        "invalid_coordinates": 0,
+        "blank_evse_id": 0,
+        "blank_serial": 0,
+        "invalid_energy": 0,
+        "zero_energy": 0,
+        "invalid_fee_or_negative": 0,
+        "missing_currency": 0,
+        "invalid_ghg": 0,
+        "invalid_gasoline": 0
+      },
+      "jan_record_eligibility": {
+        "descriptive_month": {
+          "raw": 42,
+          "eligible": 42,
+          "excluded": 0
+        },
+        "descriptive_location": {
+          "raw": 42,
+          "eligible": 42,
+          "excluded": 0
+        },
+        "energy": {
+          "raw": 42,
+          "eligible": 42,
+          "excluded": 0
+        },
+        "reported_duration": {
+          "raw": 42,
+          "eligible": 42,
+          "excluded": 0
+        },
+        "timestamp_duration": {
+          "raw": 42,
+          "eligible": 42,
+          "excluded": 0
+        },
+        "fee_by_currency": {
+          "raw": 42,
+          "eligible": 42,
+          "excluded": 0
+        },
+        "reported_ghg": {
+          "raw": 42,
+          "eligible": 42,
+          "excluded": 0
+        },
+        "reported_gasoline": {
+          "raw": 42,
+          "eligible": 42,
+          "excluded": 0
+        },
+        "gap_record_prerequisite": {
+          "raw": 42,
+          "eligible": 42,
+          "excluded": 0
+        },
+        "replay_record_prerequisite": {
+          "raw": 42,
+          "eligible": 42,
+          "excluded": 0
+        },
+        "energy_by_location": {
+          "raw": 42,
+          "eligible": 42,
+          "excluded": 0
+        }
+      },
+      "feb_record_eligibility": {
+        "descriptive_month": {
+          "raw": 59,
+          "eligible": 59,
+          "excluded": 0
+        },
+        "descriptive_location": {
+          "raw": 59,
+          "eligible": 59,
+          "excluded": 0
+        },
+        "energy": {
+          "raw": 59,
+          "eligible": 59,
+          "excluded": 0
+        },
+        "reported_duration": {
+          "raw": 59,
+          "eligible": 59,
+          "excluded": 0
+        },
+        "timestamp_duration": {
+          "raw": 59,
+          "eligible": 59,
+          "excluded": 0
+        },
+        "fee_by_currency": {
+          "raw": 59,
+          "eligible": 59,
+          "excluded": 0
+        },
+        "reported_ghg": {
+          "raw": 59,
+          "eligible": 59,
+          "excluded": 0
+        },
+        "reported_gasoline": {
+          "raw": 59,
+          "eligible": 59,
+          "excluded": 0
+        },
+        "gap_record_prerequisite": {
+          "raw": 59,
+          "eligible": 59,
+          "excluded": 0
+        },
+        "replay_record_prerequisite": {
+          "raw": 59,
+          "eligible": 59,
+          "excluded": 0
+        },
+        "energy_by_location": {
+          "raw": 59,
+          "eligible": 59,
+          "excluded": 0
+        }
+      },
+      "feb_adjacent_pair_opportunities": 59,
+      "feb_provisional_eligible_adjacent_pairs": 0,
+      "feb_excluded_pair_opportunities": 59,
+      "provisional_replay_port_screen_blockers": [
+        "reverse_identity_review_required"
+      ],
+      "provisional_replay_eligible_starts": {
+        "jan": 0,
+        "feb": 0
+      }
+    },
+    "PORT-44003f10a1fb509e": {
+      "jan_raw_starts": 43,
+      "feb_raw_starts": 45,
+      "scope_rows_all_sites_exact_key": 88,
+      "scope_rows_other_site": 0,
+      "whole_history_exact_key_rows": 1279,
+      "missing_start_all_history": 0,
+      "unresolved_scope_intervals": 0,
+      "prior_carry": 0,
+      "prebuffer": 0,
+      "jan_cross_feb": 0,
+      "feb_cross_mar": 0,
+      "duration_gt60_scope": 0,
+      "duration_gt120_scope": 0,
+      "scope_overlap_member_records": 0,
+      "scope_tied_start_records": 0,
+      "connector_class_stable": true,
+      "reverse_identifiers": {
+        "EVSE ID": {
+          "distinct": 1,
+          "blank_scope_rows": 0,
+          "associations": [
+            {
+              "equipment_id_pseudonym": "ID-4ab9482f880ceddc",
+              "all_history": {
+                "records": 2455,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-44003f10a1fb509e",
+                  "PORT-8e151aca9b6b40b3"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-09288ee601887560"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 1176
+              },
+              "boundary_scope": {
+                "records": 190,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-44003f10a1fb509e",
+                  "PORT-8e151aca9b6b40b3"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-09288ee601887560"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 102
+              },
+              "january_starts": {
+                "records": 92,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-44003f10a1fb509e",
+                  "PORT-8e151aca9b6b40b3"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-09288ee601887560"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 49
+              },
+              "february_starts": {
+                "records": 98,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-44003f10a1fb509e",
+                  "PORT-8e151aca9b6b40b3"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-09288ee601887560"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 53
+              }
+            }
+          ]
+        },
+        "System S/N": {
+          "distinct": 1,
+          "blank_scope_rows": 0,
+          "associations": [
+            {
+              "equipment_id_pseudonym": "ID-4c1c5d4321594ac4",
+              "all_history": {
+                "records": 2208,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-44003f10a1fb509e",
+                  "PORT-8e151aca9b6b40b3"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-09288ee601887560"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 1068
+              },
+              "boundary_scope": {
+                "records": 190,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-44003f10a1fb509e",
+                  "PORT-8e151aca9b6b40b3"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-09288ee601887560"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 102
+              },
+              "january_starts": {
+                "records": 92,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-44003f10a1fb509e",
+                  "PORT-8e151aca9b6b40b3"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-09288ee601887560"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 49
+              },
+              "february_starts": {
+                "records": 98,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-44003f10a1fb509e",
+                  "PORT-8e151aca9b6b40b3"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-09288ee601887560"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 53
+              }
+            }
+          ]
+        }
+      },
+      "max_observed_coordinate_span_metres": 0.0,
+      "scope_issue_counts": {
+        "exact_duplicate_group": 0,
+        "exact_duplicate_extra": 0,
+        "repeated_composite_members": 0,
+        "repeated_event_id_members": 76,
+        "repeated_resolved_interval_members": 0,
+        "missing_event_id": 0,
+        "unresolved_start": 0,
+        "unresolved_end": 0,
+        "unknown_start_zone": 0,
+        "unknown_end_zone": 0,
+        "numeric_like_end": 0,
+        "zone_conflict": 0,
+        "nonpositive_elapsed": 0,
+        "end_before_start": 0,
+        "end_equal_start": 0,
+        "invalid_total_duration": 0,
+        "invalid_charging_duration": 0,
+        "charging_exceeds_total": 0,
+        "invalid_reported_duration": 0,
+        "duration_difference_gt60": 0,
+        "duration_difference_gt120": 0,
+        "missing_site": 0,
+        "invalid_hardware": 0,
+        "missing_connector": 0,
+        "missing_station_label": 0,
+        "invalid_coordinates": 0,
+        "blank_evse_id": 0,
+        "blank_serial": 0,
+        "invalid_energy": 0,
+        "zero_energy": 0,
+        "invalid_fee_or_negative": 0,
+        "missing_currency": 0,
+        "invalid_ghg": 0,
+        "invalid_gasoline": 0
+      },
+      "jan_record_eligibility": {
+        "descriptive_month": {
+          "raw": 43,
+          "eligible": 43,
+          "excluded": 0
+        },
+        "descriptive_location": {
+          "raw": 43,
+          "eligible": 43,
+          "excluded": 0
+        },
+        "energy": {
+          "raw": 43,
+          "eligible": 43,
+          "excluded": 0
+        },
+        "reported_duration": {
+          "raw": 43,
+          "eligible": 43,
+          "excluded": 0
+        },
+        "timestamp_duration": {
+          "raw": 43,
+          "eligible": 43,
+          "excluded": 0
+        },
+        "fee_by_currency": {
+          "raw": 43,
+          "eligible": 43,
+          "excluded": 0
+        },
+        "reported_ghg": {
+          "raw": 43,
+          "eligible": 43,
+          "excluded": 0
+        },
+        "reported_gasoline": {
+          "raw": 43,
+          "eligible": 43,
+          "excluded": 0
+        },
+        "gap_record_prerequisite": {
+          "raw": 43,
+          "eligible": 43,
+          "excluded": 0
+        },
+        "replay_record_prerequisite": {
+          "raw": 43,
+          "eligible": 43,
+          "excluded": 0
+        },
+        "energy_by_location": {
+          "raw": 43,
+          "eligible": 43,
+          "excluded": 0
+        }
+      },
+      "feb_record_eligibility": {
+        "descriptive_month": {
+          "raw": 45,
+          "eligible": 45,
+          "excluded": 0
+        },
+        "descriptive_location": {
+          "raw": 45,
+          "eligible": 45,
+          "excluded": 0
+        },
+        "energy": {
+          "raw": 45,
+          "eligible": 45,
+          "excluded": 0
+        },
+        "reported_duration": {
+          "raw": 45,
+          "eligible": 45,
+          "excluded": 0
+        },
+        "timestamp_duration": {
+          "raw": 45,
+          "eligible": 45,
+          "excluded": 0
+        },
+        "fee_by_currency": {
+          "raw": 45,
+          "eligible": 45,
+          "excluded": 0
+        },
+        "reported_ghg": {
+          "raw": 45,
+          "eligible": 45,
+          "excluded": 0
+        },
+        "reported_gasoline": {
+          "raw": 45,
+          "eligible": 45,
+          "excluded": 0
+        },
+        "gap_record_prerequisite": {
+          "raw": 45,
+          "eligible": 45,
+          "excluded": 0
+        },
+        "replay_record_prerequisite": {
+          "raw": 45,
+          "eligible": 45,
+          "excluded": 0
+        },
+        "energy_by_location": {
+          "raw": 45,
+          "eligible": 45,
+          "excluded": 0
+        }
+      },
+      "feb_adjacent_pair_opportunities": 45,
+      "feb_provisional_eligible_adjacent_pairs": 0,
+      "feb_excluded_pair_opportunities": 45,
+      "provisional_replay_port_screen_blockers": [
+        "reverse_identity_review_required"
+      ],
+      "provisional_replay_eligible_starts": {
+        "jan": 0,
+        "feb": 0
+      }
+    },
+    "PORT-8e151aca9b6b40b3": {
+      "jan_raw_starts": 49,
+      "feb_raw_starts": 53,
+      "scope_rows_all_sites_exact_key": 102,
+      "scope_rows_other_site": 0,
+      "whole_history_exact_key_rows": 1176,
+      "missing_start_all_history": 0,
+      "unresolved_scope_intervals": 0,
+      "prior_carry": 0,
+      "prebuffer": 0,
+      "jan_cross_feb": 0,
+      "feb_cross_mar": 0,
+      "duration_gt60_scope": 1,
+      "duration_gt120_scope": 0,
+      "scope_overlap_member_records": 0,
+      "scope_tied_start_records": 0,
+      "connector_class_stable": true,
+      "reverse_identifiers": {
+        "EVSE ID": {
+          "distinct": 1,
+          "blank_scope_rows": 0,
+          "associations": [
+            {
+              "equipment_id_pseudonym": "ID-4ab9482f880ceddc",
+              "all_history": {
+                "records": 2455,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-44003f10a1fb509e",
+                  "PORT-8e151aca9b6b40b3"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-09288ee601887560"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 1279
+              },
+              "boundary_scope": {
+                "records": 190,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-44003f10a1fb509e",
+                  "PORT-8e151aca9b6b40b3"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-09288ee601887560"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 88
+              },
+              "january_starts": {
+                "records": 92,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-44003f10a1fb509e",
+                  "PORT-8e151aca9b6b40b3"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-09288ee601887560"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 43
+              },
+              "february_starts": {
+                "records": 98,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-44003f10a1fb509e",
+                  "PORT-8e151aca9b6b40b3"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-09288ee601887560"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 45
+              }
+            }
+          ]
+        },
+        "System S/N": {
+          "distinct": 1,
+          "blank_scope_rows": 0,
+          "associations": [
+            {
+              "equipment_id_pseudonym": "ID-4c1c5d4321594ac4",
+              "all_history": {
+                "records": 2208,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-44003f10a1fb509e",
+                  "PORT-8e151aca9b6b40b3"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-09288ee601887560"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 1140
+              },
+              "boundary_scope": {
+                "records": 190,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-44003f10a1fb509e",
+                  "PORT-8e151aca9b6b40b3"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-09288ee601887560"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 88
+              },
+              "january_starts": {
+                "records": 92,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-44003f10a1fb509e",
+                  "PORT-8e151aca9b6b40b3"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-09288ee601887560"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 43
+              },
+              "february_starts": {
+                "records": 98,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-44003f10a1fb509e",
+                  "PORT-8e151aca9b6b40b3"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-09288ee601887560"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 45
+              }
+            }
+          ]
+        }
+      },
+      "max_observed_coordinate_span_metres": 0.0,
+      "scope_issue_counts": {
+        "exact_duplicate_group": 0,
+        "exact_duplicate_extra": 0,
+        "repeated_composite_members": 0,
+        "repeated_event_id_members": 96,
+        "repeated_resolved_interval_members": 0,
+        "missing_event_id": 0,
+        "unresolved_start": 0,
+        "unresolved_end": 0,
+        "unknown_start_zone": 0,
+        "unknown_end_zone": 0,
+        "numeric_like_end": 0,
+        "zone_conflict": 0,
+        "nonpositive_elapsed": 0,
+        "end_before_start": 0,
+        "end_equal_start": 0,
+        "invalid_total_duration": 0,
+        "invalid_charging_duration": 0,
+        "charging_exceeds_total": 0,
+        "invalid_reported_duration": 0,
+        "duration_difference_gt60": 1,
+        "duration_difference_gt120": 0,
+        "missing_site": 0,
+        "invalid_hardware": 0,
+        "missing_connector": 0,
+        "missing_station_label": 0,
+        "invalid_coordinates": 0,
+        "blank_evse_id": 0,
+        "blank_serial": 0,
+        "invalid_energy": 0,
+        "zero_energy": 0,
+        "invalid_fee_or_negative": 0,
+        "missing_currency": 0,
+        "invalid_ghg": 0,
+        "invalid_gasoline": 0
+      },
+      "jan_record_eligibility": {
+        "descriptive_month": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        },
+        "descriptive_location": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        },
+        "energy": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        },
+        "reported_duration": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        },
+        "timestamp_duration": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        },
+        "fee_by_currency": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        },
+        "reported_ghg": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        },
+        "reported_gasoline": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        },
+        "gap_record_prerequisite": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        },
+        "replay_record_prerequisite": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        },
+        "energy_by_location": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        }
+      },
+      "feb_record_eligibility": {
+        "descriptive_month": {
+          "raw": 53,
+          "eligible": 53,
+          "excluded": 0
+        },
+        "descriptive_location": {
+          "raw": 53,
+          "eligible": 53,
+          "excluded": 0
+        },
+        "energy": {
+          "raw": 53,
+          "eligible": 53,
+          "excluded": 0
+        },
+        "reported_duration": {
+          "raw": 53,
+          "eligible": 53,
+          "excluded": 0
+        },
+        "timestamp_duration": {
+          "raw": 53,
+          "eligible": 52,
+          "excluded": 1
+        },
+        "fee_by_currency": {
+          "raw": 53,
+          "eligible": 53,
+          "excluded": 0
+        },
+        "reported_ghg": {
+          "raw": 53,
+          "eligible": 53,
+          "excluded": 0
+        },
+        "reported_gasoline": {
+          "raw": 53,
+          "eligible": 53,
+          "excluded": 0
+        },
+        "gap_record_prerequisite": {
+          "raw": 53,
+          "eligible": 52,
+          "excluded": 1
+        },
+        "replay_record_prerequisite": {
+          "raw": 53,
+          "eligible": 52,
+          "excluded": 1
+        },
+        "energy_by_location": {
+          "raw": 53,
+          "eligible": 53,
+          "excluded": 0
+        }
+      },
+      "feb_adjacent_pair_opportunities": 53,
+      "feb_provisional_eligible_adjacent_pairs": 0,
+      "feb_excluded_pair_opportunities": 53,
+      "provisional_replay_port_screen_blockers": [
+        "reverse_identity_review_required",
+        "invalid_or_overlapping_scope_record"
+      ],
+      "provisional_replay_eligible_starts": {
+        "jan": 0,
+        "feb": 0
+      }
+    },
+    "PORT-a984f972ee361cca": {
+      "jan_raw_starts": 49,
+      "feb_raw_starts": 54,
+      "scope_rows_all_sites_exact_key": 103,
+      "scope_rows_other_site": 0,
+      "whole_history_exact_key_rows": 888,
+      "missing_start_all_history": 0,
+      "unresolved_scope_intervals": 0,
+      "prior_carry": 0,
+      "prebuffer": 0,
+      "jan_cross_feb": 0,
+      "feb_cross_mar": 0,
+      "duration_gt60_scope": 0,
+      "duration_gt120_scope": 0,
+      "scope_overlap_member_records": 0,
+      "scope_tied_start_records": 0,
+      "connector_class_stable": true,
+      "reverse_identifiers": {
+        "EVSE ID": {
+          "distinct": 1,
+          "blank_scope_rows": 0,
+          "associations": [
+            {
+              "equipment_id_pseudonym": "ID-a4f602f0d6836969",
+              "all_history": {
+                "records": 2217,
+                "macs": 3,
+                "mac_port_keys": 6,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-28d0f94a5cfdc3aa",
+                  "PORT-2c985f65155ba9e3",
+                  "PORT-4d78d235950d18ee",
+                  "PORT-61f5e72c2c6216b7",
+                  "PORT-a984f972ee361cca",
+                  "PORT-ff4936661508aa0e"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-1f293ce10209e54a",
+                  "HW-3d3deb7c616d46fc",
+                  "HW-c09fe5927204ef00"
+                ],
+                "other_mac_records": 798,
+                "other_port_same_mac_records": 531
+              },
+              "boundary_scope": {
+                "records": 173,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-28d0f94a5cfdc3aa",
+                  "PORT-a984f972ee361cca"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-c09fe5927204ef00"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 70
+              },
+              "january_starts": {
+                "records": 87,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-28d0f94a5cfdc3aa",
+                  "PORT-a984f972ee361cca"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-c09fe5927204ef00"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 38
+              },
+              "february_starts": {
+                "records": 86,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-28d0f94a5cfdc3aa",
+                  "PORT-a984f972ee361cca"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-c09fe5927204ef00"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 32
+              }
+            }
+          ]
+        },
+        "System S/N": {
+          "distinct": 1,
+          "blank_scope_rows": 0,
+          "associations": [
+            {
+              "equipment_id_pseudonym": "ID-80e5b47d29ac9b3c",
+              "all_history": {
+                "records": 1419,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-28d0f94a5cfdc3aa",
+                  "PORT-a984f972ee361cca"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-c09fe5927204ef00"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 531
+              },
+              "boundary_scope": {
+                "records": 173,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-28d0f94a5cfdc3aa",
+                  "PORT-a984f972ee361cca"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-c09fe5927204ef00"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 70
+              },
+              "january_starts": {
+                "records": 87,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-28d0f94a5cfdc3aa",
+                  "PORT-a984f972ee361cca"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-c09fe5927204ef00"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 38
+              },
+              "february_starts": {
+                "records": 86,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-28d0f94a5cfdc3aa",
+                  "PORT-a984f972ee361cca"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-c09fe5927204ef00"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 32
+              }
+            }
+          ]
+        }
+      },
+      "max_observed_coordinate_span_metres": 0.0,
+      "scope_issue_counts": {
+        "exact_duplicate_group": 0,
+        "exact_duplicate_extra": 0,
+        "repeated_composite_members": 0,
+        "repeated_event_id_members": 86,
+        "repeated_resolved_interval_members": 0,
+        "missing_event_id": 0,
+        "unresolved_start": 0,
+        "unresolved_end": 0,
+        "unknown_start_zone": 0,
+        "unknown_end_zone": 0,
+        "numeric_like_end": 0,
+        "zone_conflict": 0,
+        "nonpositive_elapsed": 0,
+        "end_before_start": 0,
+        "end_equal_start": 0,
+        "invalid_total_duration": 0,
+        "invalid_charging_duration": 0,
+        "charging_exceeds_total": 0,
+        "invalid_reported_duration": 0,
+        "duration_difference_gt60": 0,
+        "duration_difference_gt120": 0,
+        "missing_site": 0,
+        "invalid_hardware": 0,
+        "missing_connector": 0,
+        "missing_station_label": 0,
+        "invalid_coordinates": 0,
+        "blank_evse_id": 0,
+        "blank_serial": 0,
+        "invalid_energy": 0,
+        "zero_energy": 0,
+        "invalid_fee_or_negative": 0,
+        "missing_currency": 0,
+        "invalid_ghg": 0,
+        "invalid_gasoline": 0
+      },
+      "jan_record_eligibility": {
+        "descriptive_month": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        },
+        "descriptive_location": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        },
+        "energy": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        },
+        "reported_duration": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        },
+        "timestamp_duration": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        },
+        "fee_by_currency": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        },
+        "reported_ghg": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        },
+        "reported_gasoline": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        },
+        "gap_record_prerequisite": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        },
+        "replay_record_prerequisite": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        },
+        "energy_by_location": {
+          "raw": 49,
+          "eligible": 49,
+          "excluded": 0
+        }
+      },
+      "feb_record_eligibility": {
+        "descriptive_month": {
+          "raw": 54,
+          "eligible": 54,
+          "excluded": 0
+        },
+        "descriptive_location": {
+          "raw": 54,
+          "eligible": 54,
+          "excluded": 0
+        },
+        "energy": {
+          "raw": 54,
+          "eligible": 54,
+          "excluded": 0
+        },
+        "reported_duration": {
+          "raw": 54,
+          "eligible": 54,
+          "excluded": 0
+        },
+        "timestamp_duration": {
+          "raw": 54,
+          "eligible": 54,
+          "excluded": 0
+        },
+        "fee_by_currency": {
+          "raw": 54,
+          "eligible": 54,
+          "excluded": 0
+        },
+        "reported_ghg": {
+          "raw": 54,
+          "eligible": 54,
+          "excluded": 0
+        },
+        "reported_gasoline": {
+          "raw": 54,
+          "eligible": 54,
+          "excluded": 0
+        },
+        "gap_record_prerequisite": {
+          "raw": 54,
+          "eligible": 54,
+          "excluded": 0
+        },
+        "replay_record_prerequisite": {
+          "raw": 54,
+          "eligible": 54,
+          "excluded": 0
+        },
+        "energy_by_location": {
+          "raw": 54,
+          "eligible": 54,
+          "excluded": 0
+        }
+      },
+      "feb_adjacent_pair_opportunities": 54,
+      "feb_provisional_eligible_adjacent_pairs": 0,
+      "feb_excluded_pair_opportunities": 54,
+      "provisional_replay_port_screen_blockers": [
+        "reverse_identity_review_required"
+      ],
+      "provisional_replay_eligible_starts": {
+        "jan": 0,
+        "feb": 0
+      }
+    },
+    "PORT-28d0f94a5cfdc3aa": {
+      "jan_raw_starts": 38,
+      "feb_raw_starts": 32,
+      "scope_rows_all_sites_exact_key": 70,
+      "scope_rows_other_site": 0,
+      "whole_history_exact_key_rows": 531,
+      "missing_start_all_history": 0,
+      "unresolved_scope_intervals": 0,
+      "prior_carry": 0,
+      "prebuffer": 0,
+      "jan_cross_feb": 0,
+      "feb_cross_mar": 0,
+      "duration_gt60_scope": 0,
+      "duration_gt120_scope": 0,
+      "scope_overlap_member_records": 0,
+      "scope_tied_start_records": 0,
+      "connector_class_stable": true,
+      "reverse_identifiers": {
+        "EVSE ID": {
+          "distinct": 1,
+          "blank_scope_rows": 0,
+          "associations": [
+            {
+              "equipment_id_pseudonym": "ID-a4f602f0d6836969",
+              "all_history": {
+                "records": 2217,
+                "macs": 3,
+                "mac_port_keys": 6,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-28d0f94a5cfdc3aa",
+                  "PORT-2c985f65155ba9e3",
+                  "PORT-4d78d235950d18ee",
+                  "PORT-61f5e72c2c6216b7",
+                  "PORT-a984f972ee361cca",
+                  "PORT-ff4936661508aa0e"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-1f293ce10209e54a",
+                  "HW-3d3deb7c616d46fc",
+                  "HW-c09fe5927204ef00"
+                ],
+                "other_mac_records": 798,
+                "other_port_same_mac_records": 888
+              },
+              "boundary_scope": {
+                "records": 173,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-28d0f94a5cfdc3aa",
+                  "PORT-a984f972ee361cca"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-c09fe5927204ef00"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 103
+              },
+              "january_starts": {
+                "records": 87,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-28d0f94a5cfdc3aa",
+                  "PORT-a984f972ee361cca"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-c09fe5927204ef00"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 49
+              },
+              "february_starts": {
+                "records": 86,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-28d0f94a5cfdc3aa",
+                  "PORT-a984f972ee361cca"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-c09fe5927204ef00"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 54
+              }
+            }
+          ]
+        },
+        "System S/N": {
+          "distinct": 1,
+          "blank_scope_rows": 0,
+          "associations": [
+            {
+              "equipment_id_pseudonym": "ID-80e5b47d29ac9b3c",
+              "all_history": {
+                "records": 1419,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-28d0f94a5cfdc3aa",
+                  "PORT-a984f972ee361cca"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-c09fe5927204ef00"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 888
+              },
+              "boundary_scope": {
+                "records": 173,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-28d0f94a5cfdc3aa",
+                  "PORT-a984f972ee361cca"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-c09fe5927204ef00"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 103
+              },
+              "january_starts": {
+                "records": 87,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-28d0f94a5cfdc3aa",
+                  "PORT-a984f972ee361cca"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-c09fe5927204ef00"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 49
+              },
+              "february_starts": {
+                "records": 86,
+                "macs": 1,
+                "mac_port_keys": 2,
+                "site_tuples": 1,
+                "port_key_pseudonyms": [
+                  "PORT-28d0f94a5cfdc3aa",
+                  "PORT-a984f972ee361cca"
+                ],
+                "hardware_key_pseudonyms": [
+                  "HW-c09fe5927204ef00"
+                ],
+                "other_mac_records": 0,
+                "other_port_same_mac_records": 54
+              }
+            }
+          ]
+        }
+      },
+      "max_observed_coordinate_span_metres": 0.0,
+      "scope_issue_counts": {
+        "exact_duplicate_group": 0,
+        "exact_duplicate_extra": 0,
+        "repeated_composite_members": 0,
+        "repeated_event_id_members": 60,
+        "repeated_resolved_interval_members": 0,
+        "missing_event_id": 0,
+        "unresolved_start": 0,
+        "unresolved_end": 0,
+        "unknown_start_zone": 0,
+        "unknown_end_zone": 0,
+        "numeric_like_end": 0,
+        "zone_conflict": 0,
+        "nonpositive_elapsed": 0,
+        "end_before_start": 0,
+        "end_equal_start": 0,
+        "invalid_total_duration": 0,
+        "invalid_charging_duration": 0,
+        "charging_exceeds_total": 0,
+        "invalid_reported_duration": 0,
+        "duration_difference_gt60": 0,
+        "duration_difference_gt120": 0,
+        "missing_site": 0,
+        "invalid_hardware": 0,
+        "missing_connector": 0,
+        "missing_station_label": 0,
+        "invalid_coordinates": 0,
+        "blank_evse_id": 0,
+        "blank_serial": 0,
+        "invalid_energy": 0,
+        "zero_energy": 0,
+        "invalid_fee_or_negative": 0,
+        "missing_currency": 0,
+        "invalid_ghg": 0,
+        "invalid_gasoline": 0
+      },
+      "jan_record_eligibility": {
+        "descriptive_month": {
+          "raw": 38,
+          "eligible": 38,
+          "excluded": 0
+        },
+        "descriptive_location": {
+          "raw": 38,
+          "eligible": 38,
+          "excluded": 0
+        },
+        "energy": {
+          "raw": 38,
+          "eligible": 38,
+          "excluded": 0
+        },
+        "reported_duration": {
+          "raw": 38,
+          "eligible": 38,
+          "excluded": 0
+        },
+        "timestamp_duration": {
+          "raw": 38,
+          "eligible": 38,
+          "excluded": 0
+        },
+        "fee_by_currency": {
+          "raw": 38,
+          "eligible": 38,
+          "excluded": 0
+        },
+        "reported_ghg": {
+          "raw": 38,
+          "eligible": 38,
+          "excluded": 0
+        },
+        "reported_gasoline": {
+          "raw": 38,
+          "eligible": 38,
+          "excluded": 0
+        },
+        "gap_record_prerequisite": {
+          "raw": 38,
+          "eligible": 38,
+          "excluded": 0
+        },
+        "replay_record_prerequisite": {
+          "raw": 38,
+          "eligible": 38,
+          "excluded": 0
+        },
+        "energy_by_location": {
+          "raw": 38,
+          "eligible": 38,
+          "excluded": 0
+        }
+      },
+      "feb_record_eligibility": {
+        "descriptive_month": {
+          "raw": 32,
+          "eligible": 32,
+          "excluded": 0
+        },
+        "descriptive_location": {
+          "raw": 32,
+          "eligible": 32,
+          "excluded": 0
+        },
+        "energy": {
+          "raw": 32,
+          "eligible": 32,
+          "excluded": 0
+        },
+        "reported_duration": {
+          "raw": 32,
+          "eligible": 32,
+          "excluded": 0
+        },
+        "timestamp_duration": {
+          "raw": 32,
+          "eligible": 32,
+          "excluded": 0
+        },
+        "fee_by_currency": {
+          "raw": 32,
+          "eligible": 32,
+          "excluded": 0
+        },
+        "reported_ghg": {
+          "raw": 32,
+          "eligible": 32,
+          "excluded": 0
+        },
+        "reported_gasoline": {
+          "raw": 32,
+          "eligible": 32,
+          "excluded": 0
+        },
+        "gap_record_prerequisite": {
+          "raw": 32,
+          "eligible": 32,
+          "excluded": 0
+        },
+        "replay_record_prerequisite": {
+          "raw": 32,
+          "eligible": 32,
+          "excluded": 0
+        },
+        "energy_by_location": {
+          "raw": 32,
+          "eligible": 32,
+          "excluded": 0
+        }
+      },
+      "feb_adjacent_pair_opportunities": 32,
+      "feb_provisional_eligible_adjacent_pairs": 0,
+      "feb_excluded_pair_opportunities": 32,
+      "provisional_replay_port_screen_blockers": [
+        "reverse_identity_review_required"
+      ],
+      "provisional_replay_eligible_starts": {
+        "jan": 0,
+        "feb": 0
+      }
+    }
+  },
+  "site_duration_gt60_port_keys": {
+    "PORT-8e151aca9b6b40b3": {
+      "records": 1,
+      "among_six": true
+    }
+  },
+  "provisional_replay_coverage": {
+    "jan": {
+      "raw_selected": 251,
+      "provisionally_replay_eligible": 0,
+      "excluded": 251,
+      "excluded_fraction": 1.0
+    },
+    "feb": {
+      "raw_selected": 276,
+      "provisionally_replay_eligible": 0,
+      "excluded": 276,
+      "excluded_fraction": 1.0
+    }
+  },
+  "historical_rule_coverage": {
+    "descriptive_month": {
+      "raw": 259415,
+      "eligible": 258819,
+      "excluded": 596
+    },
+    "descriptive_location": {
+      "raw": 259415,
+      "eligible": 258819,
+      "excluded": 596
+    },
+    "energy": {
+      "raw": 259415,
+      "eligible": 258819,
+      "excluded": 596
+    },
+    "reported_duration": {
+      "raw": 259415,
+      "eligible": 258775,
+      "excluded": 640
+    },
+    "timestamp_duration": {
+      "raw": 259415,
+      "eligible": 258382,
+      "excluded": 1033
+    },
+    "fee_by_currency": {
+      "raw": 259415,
+      "eligible": 257093,
+      "excluded": 2322
+    },
+    "reported_ghg": {
+      "raw": 259415,
+      "eligible": 258819,
+      "excluded": 596
+    },
+    "reported_gasoline": {
+      "raw": 259415,
+      "eligible": 258819,
+      "excluded": 596
+    },
+    "gap_record_prerequisite": {
+      "raw": 259415,
+      "eligible": 258373,
+      "excluded": 1042
+    },
+    "replay_record_prerequisite": {
+      "raw": 259415,
+      "eligible": 258373,
+      "excluded": 1042
+    },
+    "energy_by_location": {
+      "raw": 259415,
+      "eligible": 258819,
+      "excluded": 596
+    }
+  },
+  "historical_rule_coverage_by_recorded_pacific_start_year": {
+    "2011": {
+      "descriptive_month": {
+        "raw": 1275,
+        "eligible": 1275,
+        "excluded": 0
+      },
+      "descriptive_location": {
+        "raw": 1275,
+        "eligible": 1275,
+        "excluded": 0
+      },
+      "energy": {
+        "raw": 1275,
+        "eligible": 1275,
+        "excluded": 0
+      },
+      "reported_duration": {
+        "raw": 1275,
+        "eligible": 1274,
+        "excluded": 1
+      },
+      "timestamp_duration": {
+        "raw": 1275,
+        "eligible": 1269,
+        "excluded": 6
+      },
+      "fee_by_currency": {
+        "raw": 1275,
+        "eligible": 1071,
+        "excluded": 204
+      },
+      "reported_ghg": {
+        "raw": 1275,
+        "eligible": 1275,
+        "excluded": 0
+      },
+      "reported_gasoline": {
+        "raw": 1275,
+        "eligible": 1275,
+        "excluded": 0
+      },
+      "gap_record_prerequisite": {
+        "raw": 1275,
+        "eligible": 1269,
+        "excluded": 6
+      },
+      "replay_record_prerequisite": {
+        "raw": 1275,
+        "eligible": 1269,
+        "excluded": 6
+      },
+      "energy_by_location": {
+        "raw": 1275,
+        "eligible": 1275,
+        "excluded": 0
+      }
+    },
+    "2012": {
+      "descriptive_month": {
+        "raw": 6601,
+        "eligible": 6601,
+        "excluded": 0
+      },
+      "descriptive_location": {
+        "raw": 6601,
+        "eligible": 6601,
+        "excluded": 0
+      },
+      "energy": {
+        "raw": 6601,
+        "eligible": 6601,
+        "excluded": 0
+      },
+      "reported_duration": {
+        "raw": 6601,
+        "eligible": 6600,
+        "excluded": 1
+      },
+      "timestamp_duration": {
+        "raw": 6601,
+        "eligible": 6584,
+        "excluded": 17
+      },
+      "fee_by_currency": {
+        "raw": 6601,
+        "eligible": 5590,
+        "excluded": 1011
+      },
+      "reported_ghg": {
+        "raw": 6601,
+        "eligible": 6601,
+        "excluded": 0
+      },
+      "reported_gasoline": {
+        "raw": 6601,
+        "eligible": 6601,
+        "excluded": 0
+      },
+      "gap_record_prerequisite": {
+        "raw": 6601,
+        "eligible": 6584,
+        "excluded": 17
+      },
+      "replay_record_prerequisite": {
+        "raw": 6601,
+        "eligible": 6584,
+        "excluded": 17
+      },
+      "energy_by_location": {
+        "raw": 6601,
+        "eligible": 6601,
+        "excluded": 0
+      }
+    },
+    "2013": {
+      "descriptive_month": {
+        "raw": 10109,
+        "eligible": 10099,
+        "excluded": 10
+      },
+      "descriptive_location": {
+        "raw": 10109,
+        "eligible": 10099,
+        "excluded": 10
+      },
+      "energy": {
+        "raw": 10109,
+        "eligible": 10099,
+        "excluded": 10
+      },
+      "reported_duration": {
+        "raw": 10109,
+        "eligible": 10088,
+        "excluded": 21
+      },
+      "timestamp_duration": {
+        "raw": 10109,
+        "eligible": 10013,
+        "excluded": 96
+      },
+      "fee_by_currency": {
+        "raw": 10109,
+        "eligible": 9697,
+        "excluded": 412
+      },
+      "reported_ghg": {
+        "raw": 10109,
+        "eligible": 10099,
+        "excluded": 10
+      },
+      "reported_gasoline": {
+        "raw": 10109,
+        "eligible": 10099,
+        "excluded": 10
+      },
+      "gap_record_prerequisite": {
+        "raw": 10109,
+        "eligible": 10013,
+        "excluded": 96
+      },
+      "replay_record_prerequisite": {
+        "raw": 10109,
+        "eligible": 10013,
+        "excluded": 96
+      },
+      "energy_by_location": {
+        "raw": 10109,
+        "eligible": 10099,
+        "excluded": 10
+      }
+    },
+    "2014": {
+      "descriptive_month": {
+        "raw": 11722,
+        "eligible": 11718,
+        "excluded": 4
+      },
+      "descriptive_location": {
+        "raw": 11722,
+        "eligible": 11718,
+        "excluded": 4
+      },
+      "energy": {
+        "raw": 11722,
+        "eligible": 11718,
+        "excluded": 4
+      },
+      "reported_duration": {
+        "raw": 11722,
+        "eligible": 11716,
+        "excluded": 6
+      },
+      "timestamp_duration": {
+        "raw": 11722,
+        "eligible": 11645,
+        "excluded": 77
+      },
+      "fee_by_currency": {
+        "raw": 11722,
+        "eligible": 11708,
+        "excluded": 14
+      },
+      "reported_ghg": {
+        "raw": 11722,
+        "eligible": 11718,
+        "excluded": 4
+      },
+      "reported_gasoline": {
+        "raw": 11722,
+        "eligible": 11718,
+        "excluded": 4
+      },
+      "gap_record_prerequisite": {
+        "raw": 11722,
+        "eligible": 11636,
+        "excluded": 86
+      },
+      "replay_record_prerequisite": {
+        "raw": 11722,
+        "eligible": 11636,
+        "excluded": 86
+      },
+      "energy_by_location": {
+        "raw": 11722,
+        "eligible": 11718,
+        "excluded": 4
+      }
+    },
+    "2015": {
+      "descriptive_month": {
+        "raw": 23111,
+        "eligible": 22827,
+        "excluded": 284
+      },
+      "descriptive_location": {
+        "raw": 23111,
+        "eligible": 22827,
+        "excluded": 284
+      },
+      "energy": {
+        "raw": 23111,
+        "eligible": 22827,
+        "excluded": 284
+      },
+      "reported_duration": {
+        "raw": 23111,
+        "eligible": 22822,
+        "excluded": 289
+      },
+      "timestamp_duration": {
+        "raw": 23111,
+        "eligible": 22787,
+        "excluded": 324
+      },
+      "fee_by_currency": {
+        "raw": 23111,
+        "eligible": 22818,
+        "excluded": 293
+      },
+      "reported_ghg": {
+        "raw": 23111,
+        "eligible": 22827,
+        "excluded": 284
+      },
+      "reported_gasoline": {
+        "raw": 23111,
+        "eligible": 22827,
+        "excluded": 284
+      },
+      "gap_record_prerequisite": {
+        "raw": 23111,
+        "eligible": 22787,
+        "excluded": 324
+      },
+      "replay_record_prerequisite": {
+        "raw": 23111,
+        "eligible": 22787,
+        "excluded": 324
+      },
+      "energy_by_location": {
+        "raw": 23111,
+        "eligible": 22827,
+        "excluded": 284
+      }
+    },
+    "2016": {
+      "descriptive_month": {
+        "raw": 46943,
+        "eligible": 46911,
+        "excluded": 32
+      },
+      "descriptive_location": {
+        "raw": 46943,
+        "eligible": 46911,
+        "excluded": 32
+      },
+      "energy": {
+        "raw": 46943,
+        "eligible": 46911,
+        "excluded": 32
+      },
+      "reported_duration": {
+        "raw": 46943,
+        "eligible": 46899,
+        "excluded": 44
+      },
+      "timestamp_duration": {
+        "raw": 46943,
+        "eligible": 46869,
+        "excluded": 74
+      },
+      "fee_by_currency": {
+        "raw": 46943,
+        "eligible": 46897,
+        "excluded": 46
+      },
+      "reported_ghg": {
+        "raw": 46943,
+        "eligible": 46911,
+        "excluded": 32
+      },
+      "reported_gasoline": {
+        "raw": 46943,
+        "eligible": 46911,
+        "excluded": 32
+      },
+      "gap_record_prerequisite": {
+        "raw": 46943,
+        "eligible": 46869,
+        "excluded": 74
+      },
+      "replay_record_prerequisite": {
+        "raw": 46943,
+        "eligible": 46869,
+        "excluded": 74
+      },
+      "energy_by_location": {
+        "raw": 46943,
+        "eligible": 46911,
+        "excluded": 32
+      }
+    },
+    "2017": {
+      "descriptive_month": {
+        "raw": 49022,
+        "eligible": 48764,
+        "excluded": 258
+      },
+      "descriptive_location": {
+        "raw": 49022,
+        "eligible": 48764,
+        "excluded": 258
+      },
+      "energy": {
+        "raw": 49022,
+        "eligible": 48764,
+        "excluded": 258
+      },
+      "reported_duration": {
+        "raw": 49022,
+        "eligible": 48755,
+        "excluded": 267
+      },
+      "timestamp_duration": {
+        "raw": 49022,
+        "eligible": 48674,
+        "excluded": 348
+      },
+      "fee_by_currency": {
+        "raw": 49022,
+        "eligible": 48725,
+        "excluded": 297
+      },
+      "reported_ghg": {
+        "raw": 49022,
+        "eligible": 48764,
+        "excluded": 258
+      },
+      "reported_gasoline": {
+        "raw": 49022,
+        "eligible": 48764,
+        "excluded": 258
+      },
+      "gap_record_prerequisite": {
+        "raw": 49022,
+        "eligible": 48674,
+        "excluded": 348
+      },
+      "replay_record_prerequisite": {
+        "raw": 49022,
+        "eligible": 48674,
+        "excluded": 348
+      },
+      "energy_by_location": {
+        "raw": 49022,
+        "eligible": 48764,
+        "excluded": 258
+      }
+    },
+    "2018": {
+      "descriptive_month": {
+        "raw": 42803,
+        "eligible": 42801,
+        "excluded": 2
+      },
+      "descriptive_location": {
+        "raw": 42803,
+        "eligible": 42801,
+        "excluded": 2
+      },
+      "energy": {
+        "raw": 42803,
+        "eligible": 42801,
+        "excluded": 2
+      },
+      "reported_duration": {
+        "raw": 42803,
+        "eligible": 42801,
+        "excluded": 2
+      },
+      "timestamp_duration": {
+        "raw": 42803,
+        "eligible": 42773,
+        "excluded": 30
+      },
+      "fee_by_currency": {
+        "raw": 42803,
+        "eligible": 42764,
+        "excluded": 39
+      },
+      "reported_ghg": {
+        "raw": 42803,
+        "eligible": 42801,
+        "excluded": 2
+      },
+      "reported_gasoline": {
+        "raw": 42803,
+        "eligible": 42801,
+        "excluded": 2
+      },
+      "gap_record_prerequisite": {
+        "raw": 42803,
+        "eligible": 42773,
+        "excluded": 30
+      },
+      "replay_record_prerequisite": {
+        "raw": 42803,
+        "eligible": 42773,
+        "excluded": 30
+      },
+      "energy_by_location": {
+        "raw": 42803,
+        "eligible": 42801,
+        "excluded": 2
+      }
+    },
+    "2019": {
+      "descriptive_month": {
+        "raw": 47732,
+        "eligible": 47730,
+        "excluded": 2
+      },
+      "descriptive_location": {
+        "raw": 47732,
+        "eligible": 47730,
+        "excluded": 2
+      },
+      "energy": {
+        "raw": 47732,
+        "eligible": 47730,
+        "excluded": 2
+      },
+      "reported_duration": {
+        "raw": 47732,
+        "eligible": 47730,
+        "excluded": 2
+      },
+      "timestamp_duration": {
+        "raw": 47732,
+        "eligible": 47695,
+        "excluded": 37
+      },
+      "fee_by_currency": {
+        "raw": 47732,
+        "eligible": 47730,
+        "excluded": 2
+      },
+      "reported_ghg": {
+        "raw": 47732,
+        "eligible": 47730,
+        "excluded": 2
+      },
+      "reported_gasoline": {
+        "raw": 47732,
+        "eligible": 47730,
+        "excluded": 2
+      },
+      "gap_record_prerequisite": {
+        "raw": 47732,
+        "eligible": 47695,
+        "excluded": 37
+      },
+      "replay_record_prerequisite": {
+        "raw": 47732,
+        "eligible": 47695,
+        "excluded": 37
+      },
+      "energy_by_location": {
+        "raw": 47732,
+        "eligible": 47730,
+        "excluded": 2
+      }
+    },
+    "2020": {
+      "descriptive_month": {
+        "raw": 20097,
+        "eligible": 20093,
+        "excluded": 4
+      },
+      "descriptive_location": {
+        "raw": 20097,
+        "eligible": 20093,
+        "excluded": 4
+      },
+      "energy": {
+        "raw": 20097,
+        "eligible": 20093,
+        "excluded": 4
+      },
+      "reported_duration": {
+        "raw": 20097,
+        "eligible": 20090,
+        "excluded": 7
+      },
+      "timestamp_duration": {
+        "raw": 20097,
+        "eligible": 20073,
+        "excluded": 24
+      },
+      "fee_by_currency": {
+        "raw": 20097,
+        "eligible": 20093,
+        "excluded": 4
+      },
+      "reported_ghg": {
+        "raw": 20097,
+        "eligible": 20093,
+        "excluded": 4
+      },
+      "reported_gasoline": {
+        "raw": 20097,
+        "eligible": 20093,
+        "excluded": 4
+      },
+      "gap_record_prerequisite": {
+        "raw": 20097,
+        "eligible": 20073,
+        "excluded": 24
+      },
+      "replay_record_prerequisite": {
+        "raw": 20097,
+        "eligible": 20073,
+        "excluded": 24
+      },
+      "energy_by_location": {
+        "raw": 20097,
+        "eligible": 20093,
+        "excluded": 4
+      }
+    }
+  },
+  "historical_literal_blank_counts": {
+    "Station Name": 0,
+    "MAC Address": 0,
+    "Org Name": 0,
+    "Start Date": 0,
+    "Start Time Zone": 0,
+    "End Date": 0,
+    "End Time Zone": 0,
+    "Transaction Date (Pacific Time)": 209,
+    "Total Duration (hh:mm:ss)": 0,
+    "Charging Time (hh:mm:ss)": 0,
+    "Energy (kWh)": 0,
+    "GHG Savings (kg)": 0,
+    "Gasoline Savings (gallons)": 0,
+    "Port Type": 9,
+    "Port Number": 0,
+    "Plug Type": 0,
+    "EVSE ID": 78948,
+    "Address 1": 0,
+    "City": 0,
+    "State/Province": 0,
+    "Postal Code": 0,
+    "Country": 0,
+    "Latitude": 0,
+    "Longitude": 0,
+    "Currency": 1788,
+    "Fee": 0,
+    "Ended By": 248,
+    "Plug In Event Id": 0,
+    "Driver Postal Code": 8402,
+    "User ID": 7677,
+    "County": 84665,
+    "System S/N": 78948,
+    "Model Number": 78948
+  },
+  "historical_issue_counts": {
+    "exact_duplicate_group": 8,
+    "exact_duplicate_extra": 4,
+    "repeated_composite_members": 313,
+    "repeated_event_id_members": 236289,
+    "repeated_resolved_interval_members": 8,
+    "missing_event_id": 0,
+    "unresolved_start": 0,
+    "unresolved_end": 40,
+    "unknown_start_zone": 0,
+    "unknown_end_zone": 0,
+    "numeric_like_end": 40,
+    "zone_conflict": 309,
+    "nonpositive_elapsed": 12,
+    "end_before_start": 0,
+    "end_equal_start": 12,
+    "invalid_total_duration": 0,
+    "invalid_charging_duration": 0,
+    "charging_exceeds_total": 45,
+    "invalid_reported_duration": 45,
+    "duration_difference_gt60": 431,
+    "duration_difference_gt120": 339,
+    "missing_site": 0,
+    "invalid_hardware": 0,
+    "missing_connector": 9,
+    "missing_station_label": 0,
+    "invalid_coordinates": 0,
+    "blank_evse_id": 78948,
+    "blank_serial": 78948,
+    "invalid_energy": 0,
+    "zero_energy": 0,
+    "invalid_fee_or_negative": 0,
+    "missing_currency": 1788,
+    "invalid_ghg": 0,
+    "invalid_gasoline": 0
+  },
+  "historical_flag_scope": "Raw row-level prerequisites only; no historical pair or replay approval.",
+  "lineage_rule": "source SHA-256 + logical CSV record number (header=1, row index+2); not exported.",
+  "notice": "No gap values, replay outcomes, physical capacity, or cleaned records generated. Reviewer approval required."
+}

@@ -1,0 +1,82 @@
+field,logical_type,source_or_derivation,definition_and_usage
+source_sha256,string,original raw file,Immutable source hash; private lineage
+source_record_number,integer,CSV logical record number,Header=1; first data record=2; private lineage
+canonical_source_record_number,integer,first full-token identical source row,Self for nonduplicate/first; otherwise canonical row reference
+recorded_site_key,string,exact recorded site tuple hash,Observed location; not queue or capacity
+recorded_hardware_key,string,recorded MAC pseudonym,"Equipment identifier, not physical asset proof"
+recorded_port_key,string,recorded MAC and port pseudonym,"Observed key; group with recorded_site_key, not physical charger"
+station_name,string,Station Name,Exact reported station/port metadata; no inferred identity
+station_address,string,Address 1,Exact reported station/port metadata; no inferred identity
+station_city,string,City,Exact reported station/port metadata; no inferred identity
+station_state,string,State/Province,Exact reported station/port metadata; no inferred identity
+station_postal_code,string,Postal Code,Exact reported station/port metadata; no inferred identity
+station_country,string,Country,Exact reported station/port metadata; no inferred identity
+port_number,string,Port Number,Exact reported station/port metadata; no inferred identity
+port_type,string,Port Type,Exact reported station/port metadata; no inferred identity
+plug_type,string,Plug Type,Exact reported station/port metadata; no inferred identity
+station_latitude,decimal degrees,Latitude,"Recorded station coordinate, not driver coordinate"
+station_longitude,decimal degrees,Longitude,"Recorded station coordinate, not driver coordinate"
+start_date_raw,string,Start Date,Exact source token; no repair
+start_zone_raw,string,Start Time Zone,Exact source token; no repair
+end_date_raw,string,End Date,Exact source token; no repair
+end_zone_raw,string,End Time Zone,Exact source token; no repair
+reported_total_raw,string,Total Duration (hh:mm:ss),Exact source token; no repair
+reported_charging_raw,string,Charging Time (hh:mm:ss),Exact source token; no repair
+start_utc,UTC ISO-8601 string,strict parsed recorded start,Empty if unresolved; check zone/eligibility flags. Not actual arrival
+end_utc,UTC ISO-8601 string,strict parsed recorded end,Empty if unresolved; not confirmed unplug or availability
+recorded_pacific_start_month,YYYY-MM string,parsed start in America/Los_Angeles,Use only with descriptive-month eligibility
+reported_total_seconds,seconds,strict reported total duration,Use eligible_reported_total_duration; not confirmed occupancy
+reported_charging_seconds,seconds,strict reported charging duration,Use eligible_active_charging_duration; no post-completion idle inference
+timestamp_elapsed_seconds,seconds,recorded end UTC minus start UTC,Use eligible_timestamp_duration; no imputation
+timestamp_total_absolute_difference_seconds,seconds,absolute difference of elapsed and reported total,"Diagnostic only, screening difference"
+energy_kwh,decimal,Energy (kWh),Reported energy; use eligible_energy
+fee,decimal,Fee,Recorded fee; use eligible_fee_by_currency; no conversion
+ghg_savings_kg,decimal,GHG Savings (kg),Source-reported savings; not independently measured
+gasoline_savings_gallons,decimal,Gasoline Savings (gallons),Source-reported savings; not independently measured
+currency,string,Currency,Exact source currency; group fees separately
+canonical_record,0/1 integer,derived diagnostic,One lowest logical row per exact full-token group; nonduplicates canonical
+analytic_base,0/1 integer,derived diagnostic,Canonical and free of unresolved composite/interval conflicts
+issue_exact_duplicate_group_member,0/1 integer,derived diagnostic,"Diagnostic: exact duplicate group member; flags may overlap, not deletion"
+issue_exact_duplicate_extra,0/1 integer,derived diagnostic,"Diagnostic: exact duplicate extra; flags may overlap, not deletion"
+issue_repeated_bare_event_id,0/1 integer,derived diagnostic,"Diagnostic: repeated bare event id; flags may overlap, not deletion"
+issue_canonical_composite_conflict,0/1 integer,derived diagnostic,"Diagnostic: canonical composite conflict; flags may overlap, not deletion"
+issue_canonical_repeated_interval_conflict,0/1 integer,derived diagnostic,"Diagnostic: canonical repeated interval conflict; flags may overlap, not deletion"
+issue_missing_event_id,0/1 integer,derived diagnostic,"Diagnostic: missing event id; flags may overlap, not deletion"
+issue_unresolved_start,0/1 integer,derived diagnostic,"Diagnostic: unresolved start; flags may overlap, not deletion"
+issue_unresolved_end,0/1 integer,derived diagnostic,"Diagnostic: unresolved end; flags may overlap, not deletion"
+issue_numeric_like_unresolved_end,0/1 integer,derived diagnostic,"Diagnostic: numeric like unresolved end; flags may overlap, not deletion"
+issue_start_zone_conflict,0/1 integer,derived diagnostic,"Diagnostic: start zone conflict; flags may overlap, not deletion"
+issue_end_zone_conflict,0/1 integer,derived diagnostic,"Diagnostic: end zone conflict; flags may overlap, not deletion"
+issue_unknown_start_zone,0/1 integer,derived diagnostic,"Diagnostic: unknown start zone; flags may overlap, not deletion"
+issue_unknown_end_zone,0/1 integer,derived diagnostic,"Diagnostic: unknown end zone; flags may overlap, not deletion"
+issue_nonpositive_elapsed,0/1 integer,derived diagnostic,"Diagnostic: nonpositive elapsed; flags may overlap, not deletion"
+issue_invalid_total_duration,0/1 integer,derived diagnostic,"Diagnostic: invalid total duration; flags may overlap, not deletion"
+issue_invalid_charging_duration,0/1 integer,derived diagnostic,"Diagnostic: invalid charging duration; flags may overlap, not deletion"
+issue_charging_exceeds_total,0/1 integer,derived diagnostic,"Diagnostic: charging exceeds total; flags may overlap, not deletion"
+issue_duration_difference_gt60,0/1 integer,derived diagnostic,"Diagnostic: duration difference gt60; flags may overlap, not deletion"
+issue_duration_difference_gt120,0/1 integer,derived diagnostic,"Diagnostic: duration difference gt120; flags may overlap, not deletion"
+issue_missing_site,0/1 integer,derived diagnostic,"Diagnostic: missing site; flags may overlap, not deletion"
+issue_invalid_hardware,0/1 integer,derived diagnostic,"Diagnostic: invalid hardware; flags may overlap, not deletion"
+issue_missing_connector,0/1 integer,derived diagnostic,"Diagnostic: missing connector; flags may overlap, not deletion"
+issue_missing_station_label,0/1 integer,derived diagnostic,"Diagnostic: missing station label; flags may overlap, not deletion"
+issue_invalid_coordinates,0/1 integer,derived diagnostic,"Diagnostic: invalid coordinates; flags may overlap, not deletion"
+issue_blank_evse_id,0/1 integer,derived diagnostic,"Diagnostic: blank evse id; flags may overlap, not deletion"
+issue_blank_system_serial,0/1 integer,derived diagnostic,"Diagnostic: blank system serial; flags may overlap, not deletion"
+issue_invalid_energy,0/1 integer,derived diagnostic,"Diagnostic: invalid energy; flags may overlap, not deletion"
+issue_zero_energy,0/1 integer,derived diagnostic,"Diagnostic: zero energy; flags may overlap, not deletion"
+issue_invalid_or_negative_fee,0/1 integer,derived diagnostic,"Diagnostic: invalid or negative fee; flags may overlap, not deletion"
+issue_missing_currency,0/1 integer,derived diagnostic,"Diagnostic: missing currency; flags may overlap, not deletion"
+issue_invalid_reported_ghg,0/1 integer,derived diagnostic,"Diagnostic: invalid reported ghg; flags may overlap, not deletion"
+issue_invalid_reported_gasoline,0/1 integer,derived diagnostic,"Diagnostic: invalid reported gasoline; flags may overlap, not deletion"
+eligible_descriptive_month,0/1 integer,derived diagnostic,"Metric-specific eligibility: descriptive month; 1 eligible, 0 excluded"
+eligible_descriptive_location,0/1 integer,derived diagnostic,"Metric-specific eligibility: descriptive location; 1 eligible, 0 excluded"
+eligible_energy,0/1 integer,derived diagnostic,"Metric-specific eligibility: energy; 1 eligible, 0 excluded"
+eligible_reported_duration,0/1 integer,derived diagnostic,"Metric-specific eligibility: reported duration; 1 eligible, 0 excluded"
+eligible_timestamp_duration,0/1 integer,derived diagnostic,"Metric-specific eligibility: timestamp duration; 1 eligible, 0 excluded"
+eligible_fee_by_currency,0/1 integer,derived diagnostic,"Metric-specific eligibility: fee by currency; 1 eligible, 0 excluded"
+eligible_reported_ghg,0/1 integer,derived diagnostic,"Metric-specific eligibility: reported ghg; 1 eligible, 0 excluded"
+eligible_reported_gasoline,0/1 integer,derived diagnostic,"Metric-specific eligibility: reported gasoline; 1 eligible, 0 excluded"
+eligible_gap_record_prerequisite,0/1 integer,derived diagnostic,"Metric-specific eligibility: gap record prerequisite; 1 eligible, 0 excluded; row prerequisite only; no pair/gap/replay approval"
+eligible_energy_by_location,0/1 integer,derived diagnostic,"Metric-specific eligibility: energy by location; 1 eligible, 0 excluded"
+eligible_reported_total_duration,0/1 integer,derived diagnostic,"Metric-specific eligibility: reported total duration; 1 eligible, 0 excluded"
+eligible_active_charging_duration,0/1 integer,derived diagnostic,"Metric-specific eligibility: active charging duration; 1 eligible, 0 excluded"

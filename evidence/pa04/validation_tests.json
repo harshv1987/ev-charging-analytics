@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "tests": [
+    {
+      "name": "input_hashes_size_ordered_header_width_and_parser",
+      "status": "PASS"
+    },
+    {
+      "name": "one_first_source_record_per_exact_group",
+      "status": "PASS"
+    },
+    {
+      "name": "PA03_duplicate_group_diagnostics_reproduced",
+      "status": "PASS"
+    },
+    {
+      "name": "conflicts_recomputed_only_on_canonical_records",
+      "status": "PASS"
+    },
+    {
+      "name": "PA03_all_11_masks_reproduced_globally_and_by_year",
+      "status": "PASS"
+    },
+    {
+      "name": "revised_duplicate_policy_never_loses_prior_eligible_rows",
+      "status": "PASS"
+    },
+    {
+      "name": "all_metric_counts_and_disjoint_exclusion_reasons_reconcile_by_year",
+      "status": "PASS"
+    },
+    {
+      "name": "lineage_and_canonical_integrity",
+      "status": "PASS"
+    },
+    {
+      "name": "no_conflicted_or_noncanonical_eligible_rows",
+      "status": "PASS"
+    },
+    {
+      "name": "raw_timestamp_preservation_no_imputation",
+      "status": "PASS"
+    },
+    {
+      "name": "numeric_metric_invariants",
+      "status": "PASS"
+    },
+    {
+      "name": "privacy_allowlist_and_dictionary_coverage_no_replay_field",
+      "status": "PASS"
+    },
+    {
+      "name": "actual_data_CSV_roundtrip_lineage_raw_timestamps_and_all_flags",
+      "status": "PASS"
+    },
+    {
+      "name": "original_raw_SHA256_and_size_unchanged_after_processing",
+      "status": "PASS"
+    }
+  ],
+  "note": "Executed only on authentic CSV and its derived private output; no synthetic test fixtures."
+}

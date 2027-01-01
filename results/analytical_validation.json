@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "database_preanalysis_recheck": "exact match to PA-05 after-repeat SQL",
+  "annual_monthly_global_counts": "matched accepted PA-04 per year and total",
+  "site_start_and_energy_counts": "matched accepted PA-04 per year; all site-year monthly counts and amounts reconcile",
+  "fee_counts": "matched per year and total (currency kept separate)",
+  "2019_daily_hourly_weekday_counts": "each matched accepted 2019 starts",
+  "gap_status": "DESCRIPTIVE_ONLY",
+  "privacy": "No individual records; numeric aggregates with n<5 withheld in exported tables."
+}

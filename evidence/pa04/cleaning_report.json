@@ -1,0 +1,914 @@
+{
+  "action": "CR-01-PA-04",
+  "status": "CLEANING_OUTPUT_PENDING_INDEPENDENT_REVIEW",
+  "source_sha256_before": "e65f5f5d3861cdd6bf3da2de97aabe590d7708e001db1532202eec52081ba82c",
+  "source_sha256_after": "e65f5f5d3861cdd6bf3da2de97aabe590d7708e001db1532202eec52081ba82c",
+  "source_bytes": 85445823,
+  "raw_rows": 259415,
+  "raw_columns": 33,
+  "private_analytical_rows": 259415,
+  "analytical_columns": 81,
+  "lineage": "source_sha256 + source_record_number; lowest identical raw logical row canonical",
+  "canonical_counts": {
+    "exact_group_members": 8,
+    "exact_extra_noncanonical": 4,
+    "canonical_rows": 259411,
+    "old_composite_members": 313,
+    "new_canonical_composite_conflict_members": 305,
+    "old_interval_members": 8,
+    "new_canonical_interval_conflict_members": 0,
+    "old_group_exclusion_union": 313,
+    "new_group_exclusion_union": 309,
+    "old_base_eligible": 259102,
+    "new_base_eligible": 259106,
+    "canonical_conflict_union": 305,
+    "both_canonical_conflicts": 0,
+    "reinstated_base_rows": 4
+  },
+  "issue_counts_nonadditive": {
+    "exact_duplicate_group_member": 8,
+    "exact_duplicate_extra": 4,
+    "repeated_bare_event_id": 236289,
+    "canonical_composite_conflict": 305,
+    "canonical_repeated_interval_conflict": 0,
+    "missing_event_id": 0,
+    "unresolved_start": 0,
+    "unresolved_end": 40,
+    "numeric_like_unresolved_end": 40,
+    "start_zone_conflict": 283,
+    "end_zone_conflict": 274,
+    "unknown_start_zone": 0,
+    "unknown_end_zone": 0,
+    "nonpositive_elapsed": 12,
+    "invalid_total_duration": 0,
+    "invalid_charging_duration": 0,
+    "charging_exceeds_total": 45,
+    "duration_difference_gt60": 431,
+    "duration_difference_gt120": 339,
+    "missing_site": 0,
+    "invalid_hardware": 0,
+    "missing_connector": 9,
+    "missing_station_label": 0,
+    "invalid_coordinates": 0,
+    "blank_evse_id": 78948,
+    "blank_system_serial": 78948,
+    "invalid_energy": 0,
+    "zero_energy": 0,
+    "invalid_or_negative_fee": 0,
+    "missing_currency": 1788,
+    "invalid_reported_ghg": 0,
+    "invalid_reported_gasoline": 0
+  },
+  "pa03_original_global_reproduced": {
+    "descriptive_month": {
+      "raw": 259415,
+      "eligible": 258819,
+      "excluded": 596
+    },
+    "descriptive_location": {
+      "raw": 259415,
+      "eligible": 258819,
+      "excluded": 596
+    },
+    "energy": {
+      "raw": 259415,
+      "eligible": 258819,
+      "excluded": 596
+    },
+    "reported_duration": {
+      "raw": 259415,
+      "eligible": 258775,
+      "excluded": 640
+    },
+    "timestamp_duration": {
+      "raw": 259415,
+      "eligible": 258382,
+      "excluded": 1033
+    },
+    "fee_by_currency": {
+      "raw": 259415,
+      "eligible": 257093,
+      "excluded": 2322
+    },
+    "reported_ghg": {
+      "raw": 259415,
+      "eligible": 258819,
+      "excluded": 596
+    },
+    "reported_gasoline": {
+      "raw": 259415,
+      "eligible": 258819,
+      "excluded": 596
+    },
+    "gap_record_prerequisite": {
+      "raw": 259415,
+      "eligible": 258373,
+      "excluded": 1042
+    },
+    "replay_record_prerequisite": {
+      "raw": 259415,
+      "eligible": 258373,
+      "excluded": 1042
+    },
+    "energy_by_location": {
+      "raw": 259415,
+      "eligible": 258819,
+      "excluded": 596
+    }
+  },
+  "pa03_original_yearly_reproduced": {
+    "2011": {
+      "descriptive_month": {
+        "raw": 1275,
+        "eligible": 1275,
+        "excluded": 0
+      },
+      "descriptive_location": {
+        "raw": 1275,
+        "eligible": 1275,
+        "excluded": 0
+      },
+      "energy": {
+        "raw": 1275,
+        "eligible": 1275,
+        "excluded": 0
+      },
+      "reported_duration": {
+        "raw": 1275,
+        "eligible": 1274,
+        "excluded": 1
+      },
+      "timestamp_duration": {
+        "raw": 1275,
+        "eligible": 1269,
+        "excluded": 6
+      },
+      "fee_by_currency": {
+        "raw": 1275,
+        "eligible": 1071,
+        "excluded": 204
+      },
+      "reported_ghg": {
+        "raw": 1275,
+        "eligible": 1275,
+        "excluded": 0
+      },
+      "reported_gasoline": {
+        "raw": 1275,
+        "eligible": 1275,
+        "excluded": 0
+      },
+      "gap_record_prerequisite": {
+        "raw": 1275,
+        "eligible": 1269,
+        "excluded": 6
+      },
+      "replay_record_prerequisite": {
+        "raw": 1275,
+        "eligible": 1269,
+        "excluded": 6
+      },
+      "energy_by_location": {
+        "raw": 1275,
+        "eligible": 1275,
+        "excluded": 0
+      }
+    },
+    "2012": {
+      "descriptive_month": {
+        "raw": 6601,
+        "eligible": 6601,
+        "excluded": 0
+      },
+      "descriptive_location": {
+        "raw": 6601,
+        "eligible": 6601,
+        "excluded": 0
+      },
+      "energy": {
+        "raw": 6601,
+        "eligible": 6601,
+        "excluded": 0
+      },
+      "reported_duration": {
+        "raw": 6601,
+        "eligible": 6600,
+        "excluded": 1
+      },
+      "timestamp_duration": {
+        "raw": 6601,
+        "eligible": 6584,
+        "excluded": 17
+      },
+      "fee_by_currency": {
+        "raw": 6601,
+        "eligible": 5590,
+        "excluded": 1011
+      },
+      "reported_ghg": {
+        "raw": 6601,
+        "eligible": 6601,
+        "excluded": 0
+      },
+      "reported_gasoline": {
+        "raw": 6601,
+        "eligible": 6601,
+        "excluded": 0
+      },
+      "gap_record_prerequisite": {
+        "raw": 6601,
+        "eligible": 6584,
+        "excluded": 17
+      },
+      "replay_record_prerequisite": {
+        "raw": 6601,
+        "eligible": 6584,
+        "excluded": 17
+      },
+      "energy_by_location": {
+        "raw": 6601,
+        "eligible": 6601,
+        "excluded": 0
+      }
+    },
+    "2013": {
+      "descriptive_month": {
+        "raw": 10109,
+        "eligible": 10099,
+        "excluded": 10
+      },
+      "descriptive_location": {
+        "raw": 10109,
+        "eligible": 10099,
+        "excluded": 10
+      },
+      "energy": {
+        "raw": 10109,
+        "eligible": 10099,
+        "excluded": 10
+      },
+      "reported_duration": {
+        "raw": 10109,
+        "eligible": 10088,
+        "excluded": 21
+      },
+      "timestamp_duration": {
+        "raw": 10109,
+        "eligible": 10013,
+        "excluded": 96
+      },
+      "fee_by_currency": {
+        "raw": 10109,
+        "eligible": 9697,
+        "excluded": 412
+      },
+      "reported_ghg": {
+        "raw": 10109,
+        "eligible": 10099,
+        "excluded": 10
+      },
+      "reported_gasoline": {
+        "raw": 10109,
+        "eligible": 10099,
+        "excluded": 10
+      },
+      "gap_record_prerequisite": {
+        "raw": 10109,
+        "eligible": 10013,
+        "excluded": 96
+      },
+      "replay_record_prerequisite": {
+        "raw": 10109,
+        "eligible": 10013,
+        "excluded": 96
+      },
+      "energy_by_location": {
+        "raw": 10109,
+        "eligible": 10099,
+        "excluded": 10
+      }
+    },
+    "2014": {
+      "descriptive_month": {
+        "raw": 11722,
+        "eligible": 11718,
+        "excluded": 4
+      },
+      "descriptive_location": {
+        "raw": 11722,
+        "eligible": 11718,
+        "excluded": 4
+      },
+      "energy": {
+        "raw": 11722,
+        "eligible": 11718,
+        "excluded": 4
+      },
+      "reported_duration": {
+        "raw": 11722,
+        "eligible": 11716,
+        "excluded": 6
+      },
+      "timestamp_duration": {
+        "raw": 11722,
+        "eligible": 11645,
+        "excluded": 77
+      },
+      "fee_by_currency": {
+        "raw": 11722,
+        "eligible": 11708,
+        "excluded": 14
+      },
+      "reported_ghg": {
+        "raw": 11722,
+        "eligible": 11718,
+        "excluded": 4
+      },
+      "reported_gasoline": {
+        "raw": 11722,
+        "eligible": 11718,
+        "excluded": 4
+      },
+      "gap_record_prerequisite": {
+        "raw": 11722,
+        "eligible": 11636,
+        "excluded": 86
+      },
+      "replay_record_prerequisite": {
+        "raw": 11722,
+        "eligible": 11636,
+        "excluded": 86
+      },
+      "energy_by_location": {
+        "raw": 11722,
+        "eligible": 11718,
+        "excluded": 4
+      }
+    },
+    "2015": {
+      "descriptive_month": {
+        "raw": 23111,
+        "eligible": 22827,
+        "excluded": 284
+      },
+      "descriptive_location": {
+        "raw": 23111,
+        "eligible": 22827,
+        "excluded": 284
+      },
+      "energy": {
+        "raw": 23111,
+        "eligible": 22827,
+        "excluded": 284
+      },
+      "reported_duration": {
+        "raw": 23111,
+        "eligible": 22822,
+        "excluded": 289
+      },
+      "timestamp_duration": {
+        "raw": 23111,
+        "eligible": 22787,
+        "excluded": 324
+      },
+      "fee_by_currency": {
+        "raw": 23111,
+        "eligible": 22818,
+        "excluded": 293
+      },
+      "reported_ghg": {
+        "raw": 23111,
+        "eligible": 22827,
+        "excluded": 284
+      },
+      "reported_gasoline": {
+        "raw": 23111,
+        "eligible": 22827,
+        "excluded": 284
+      },
+      "gap_record_prerequisite": {
+        "raw": 23111,
+        "eligible": 22787,
+        "excluded": 324
+      },
+      "replay_record_prerequisite": {
+        "raw": 23111,
+        "eligible": 22787,
+        "excluded": 324
+      },
+      "energy_by_location": {
+        "raw": 23111,
+        "eligible": 22827,
+        "excluded": 284
+      }
+    },
+    "2016": {
+      "descriptive_month": {
+        "raw": 46943,
+        "eligible": 46911,
+        "excluded": 32
+      },
+      "descriptive_location": {
+        "raw": 46943,
+        "eligible": 46911,
+        "excluded": 32
+      },
+      "energy": {
+        "raw": 46943,
+        "eligible": 46911,
+        "excluded": 32
+      },
+      "reported_duration": {
+        "raw": 46943,
+        "eligible": 46899,
+        "excluded": 44
+      },
+      "timestamp_duration": {
+        "raw": 46943,
+        "eligible": 46869,
+        "excluded": 74
+      },
+      "fee_by_currency": {
+        "raw": 46943,
+        "eligible": 46897,
+        "excluded": 46
+      },
+      "reported_ghg": {
+        "raw": 46943,
+        "eligible": 46911,
+        "excluded": 32
+      },
+      "reported_gasoline": {
+        "raw": 46943,
+        "eligible": 46911,
+        "excluded": 32
+      },
+      "gap_record_prerequisite": {
+        "raw": 46943,
+        "eligible": 46869,
+        "excluded": 74
+      },
+      "replay_record_prerequisite": {
+        "raw": 46943,
+        "eligible": 46869,
+        "excluded": 74
+      },
+      "energy_by_location": {
+        "raw": 46943,
+        "eligible": 46911,
+        "excluded": 32
+      }
+    },
+    "2017": {
+      "descriptive_month": {
+        "raw": 49022,
+        "eligible": 48764,
+        "excluded": 258
+      },
+      "descriptive_location": {
+        "raw": 49022,
+        "eligible": 48764,
+        "excluded": 258
+      },
+      "energy": {
+        "raw": 49022,
+        "eligible": 48764,
+        "excluded": 258
+      },
+      "reported_duration": {
+        "raw": 49022,
+        "eligible": 48755,
+        "excluded": 267
+      },
+      "timestamp_duration": {
+        "raw": 49022,
+        "eligible": 48674,
+        "excluded": 348
+      },
+      "fee_by_currency": {
+        "raw": 49022,
+        "eligible": 48725,
+        "excluded": 297
+      },
+      "reported_ghg": {
+        "raw": 49022,
+        "eligible": 48764,
+        "excluded": 258
+      },
+      "reported_gasoline": {
+        "raw": 49022,
+        "eligible": 48764,
+        "excluded": 258
+      },
+      "gap_record_prerequisite": {
+        "raw": 49022,
+        "eligible": 48674,
+        "excluded": 348
+      },
+      "replay_record_prerequisite": {
+        "raw": 49022,
+        "eligible": 48674,
+        "excluded": 348
+      },
+      "energy_by_location": {
+        "raw": 49022,
+        "eligible": 48764,
+        "excluded": 258
+      }
+    },
+    "2018": {
+      "descriptive_month": {
+        "raw": 42803,
+        "eligible": 42801,
+        "excluded": 2
+      },
+      "descriptive_location": {
+        "raw": 42803,
+        "eligible": 42801,
+        "excluded": 2
+      },
+      "energy": {
+        "raw": 42803,
+        "eligible": 42801,
+        "excluded": 2
+      },
+      "reported_duration": {
+        "raw": 42803,
+        "eligible": 42801,
+        "excluded": 2
+      },
+      "timestamp_duration": {
+        "raw": 42803,
+        "eligible": 42773,
+        "excluded": 30
+      },
+      "fee_by_currency": {
+        "raw": 42803,
+        "eligible": 42764,
+        "excluded": 39
+      },
+      "reported_ghg": {
+        "raw": 42803,
+        "eligible": 42801,
+        "excluded": 2
+      },
+      "reported_gasoline": {
+        "raw": 42803,
+        "eligible": 42801,
+        "excluded": 2
+      },
+      "gap_record_prerequisite": {
+        "raw": 42803,
+        "eligible": 42773,
+        "excluded": 30
+      },
+      "replay_record_prerequisite": {
+        "raw": 42803,
+        "eligible": 42773,
+        "excluded": 30
+      },
+      "energy_by_location": {
+        "raw": 42803,
+        "eligible": 42801,
+        "excluded": 2
+      }
+    },
+    "2019": {
+      "descriptive_month": {
+        "raw": 47732,
+        "eligible": 47730,
+        "excluded": 2
+      },
+      "descriptive_location": {
+        "raw": 47732,
+        "eligible": 47730,
+        "excluded": 2
+      },
+      "energy": {
+        "raw": 47732,
+        "eligible": 47730,
+        "excluded": 2
+      },
+      "reported_duration": {
+        "raw": 47732,
+        "eligible": 47730,
+        "excluded": 2
+      },
+      "timestamp_duration": {
+        "raw": 47732,
+        "eligible": 47695,
+        "excluded": 37
+      },
+      "fee_by_currency": {
+        "raw": 47732,
+        "eligible": 47730,
+        "excluded": 2
+      },
+      "reported_ghg": {
+        "raw": 47732,
+        "eligible": 47730,
+        "excluded": 2
+      },
+      "reported_gasoline": {
+        "raw": 47732,
+        "eligible": 47730,
+        "excluded": 2
+      },
+      "gap_record_prerequisite": {
+        "raw": 47732,
+        "eligible": 47695,
+        "excluded": 37
+      },
+      "replay_record_prerequisite": {
+        "raw": 47732,
+        "eligible": 47695,
+        "excluded": 37
+      },
+      "energy_by_location": {
+        "raw": 47732,
+        "eligible": 47730,
+        "excluded": 2
+      }
+    },
+    "2020": {
+      "descriptive_month": {
+        "raw": 20097,
+        "eligible": 20093,
+        "excluded": 4
+      },
+      "descriptive_location": {
+        "raw": 20097,
+        "eligible": 20093,
+        "excluded": 4
+      },
+      "energy": {
+        "raw": 20097,
+        "eligible": 20093,
+        "excluded": 4
+      },
+      "reported_duration": {
+        "raw": 20097,
+        "eligible": 20090,
+        "excluded": 7
+      },
+      "timestamp_duration": {
+        "raw": 20097,
+        "eligible": 20073,
+        "excluded": 24
+      },
+      "fee_by_currency": {
+        "raw": 20097,
+        "eligible": 20093,
+        "excluded": 4
+      },
+      "reported_ghg": {
+        "raw": 20097,
+        "eligible": 20093,
+        "excluded": 4
+      },
+      "reported_gasoline": {
+        "raw": 20097,
+        "eligible": 20093,
+        "excluded": 4
+      },
+      "gap_record_prerequisite": {
+        "raw": 20097,
+        "eligible": 20073,
+        "excluded": 24
+      },
+      "replay_record_prerequisite": {
+        "raw": 20097,
+        "eligible": 20073,
+        "excluded": 24
+      },
+      "energy_by_location": {
+        "raw": 20097,
+        "eligible": 20093,
+        "excluded": 4
+      }
+    }
+  },
+  "current_global_metric_counts": [
+    {
+      "period": "ALL",
+      "metric": "descriptive_month",
+      "raw": 259415,
+      "eligible": 258823,
+      "excluded": 592,
+      "eligible_fraction": 0.9977179423,
+      "pa03_reference_eligible": 258819,
+      "pa03_reference_excluded": 596,
+      "newly_eligible": 4,
+      "newly_excluded": 0,
+      "delta_eligible": 4,
+      "excluded_noncanonical": 4,
+      "excluded_composite_conflict": 305,
+      "excluded_interval_conflict_only": 0,
+      "excluded_other_metric_conditions": 283
+    },
+    {
+      "period": "ALL",
+      "metric": "descriptive_location",
+      "raw": 259415,
+      "eligible": 258823,
+      "excluded": 592,
+      "eligible_fraction": 0.9977179423,
+      "pa03_reference_eligible": 258819,
+      "pa03_reference_excluded": 596,
+      "newly_eligible": 4,
+      "newly_excluded": 0,
+      "delta_eligible": 4,
+      "excluded_noncanonical": 4,
+      "excluded_composite_conflict": 305,
+      "excluded_interval_conflict_only": 0,
+      "excluded_other_metric_conditions": 283
+    },
+    {
+      "period": "ALL",
+      "metric": "energy",
+      "raw": 259415,
+      "eligible": 258823,
+      "excluded": 592,
+      "eligible_fraction": 0.9977179423,
+      "pa03_reference_eligible": 258819,
+      "pa03_reference_excluded": 596,
+      "newly_eligible": 4,
+      "newly_excluded": 0,
+      "delta_eligible": 4,
+      "excluded_noncanonical": 4,
+      "excluded_composite_conflict": 305,
+      "excluded_interval_conflict_only": 0,
+      "excluded_other_metric_conditions": 283
+    },
+    {
+      "period": "ALL",
+      "metric": "reported_duration",
+      "raw": 259415,
+      "eligible": 258779,
+      "excluded": 636,
+      "eligible_fraction": 0.9975483299,
+      "pa03_reference_eligible": 258775,
+      "pa03_reference_excluded": 640,
+      "newly_eligible": 4,
+      "newly_excluded": 0,
+      "delta_eligible": 4,
+      "excluded_noncanonical": 4,
+      "excluded_composite_conflict": 305,
+      "excluded_interval_conflict_only": 0,
+      "excluded_other_metric_conditions": 327
+    },
+    {
+      "period": "ALL",
+      "metric": "timestamp_duration",
+      "raw": 259415,
+      "eligible": 258386,
+      "excluded": 1029,
+      "eligible_fraction": 0.9960333828,
+      "pa03_reference_eligible": 258382,
+      "pa03_reference_excluded": 1033,
+      "newly_eligible": 4,
+      "newly_excluded": 0,
+      "delta_eligible": 4,
+      "excluded_noncanonical": 4,
+      "excluded_composite_conflict": 305,
+      "excluded_interval_conflict_only": 0,
+      "excluded_other_metric_conditions": 720
+    },
+    {
+      "period": "ALL",
+      "metric": "fee_by_currency",
+      "raw": 259415,
+      "eligible": 257097,
+      "excluded": 2318,
+      "eligible_fraction": 0.9910645105,
+      "pa03_reference_eligible": 257093,
+      "pa03_reference_excluded": 2322,
+      "newly_eligible": 4,
+      "newly_excluded": 0,
+      "delta_eligible": 4,
+      "excluded_noncanonical": 4,
+      "excluded_composite_conflict": 305,
+      "excluded_interval_conflict_only": 0,
+      "excluded_other_metric_conditions": 2009
+    },
+    {
+      "period": "ALL",
+      "metric": "reported_ghg",
+      "raw": 259415,
+      "eligible": 258823,
+      "excluded": 592,
+      "eligible_fraction": 0.9977179423,
+      "pa03_reference_eligible": 258819,
+      "pa03_reference_excluded": 596,
+      "newly_eligible": 4,
+      "newly_excluded": 0,
+      "delta_eligible": 4,
+      "excluded_noncanonical": 4,
+      "excluded_composite_conflict": 305,
+      "excluded_interval_conflict_only": 0,
+      "excluded_other_metric_conditions": 283
+    },
+    {
+      "period": "ALL",
+      "metric": "reported_gasoline",
+      "raw": 259415,
+      "eligible": 258823,
+      "excluded": 592,
+      "eligible_fraction": 0.9977179423,
+      "pa03_reference_eligible": 258819,
+      "pa03_reference_excluded": 596,
+      "newly_eligible": 4,
+      "newly_excluded": 0,
+      "delta_eligible": 4,
+      "excluded_noncanonical": 4,
+      "excluded_composite_conflict": 305,
+      "excluded_interval_conflict_only": 0,
+      "excluded_other_metric_conditions": 283
+    },
+    {
+      "period": "ALL",
+      "metric": "gap_record_prerequisite",
+      "raw": 259415,
+      "eligible": 258377,
+      "excluded": 1038,
+      "eligible_fraction": 0.9959986894,
+      "pa03_reference_eligible": 258373,
+      "pa03_reference_excluded": 1042,
+      "newly_eligible": 4,
+      "newly_excluded": 0,
+      "delta_eligible": 4,
+      "excluded_noncanonical": 4,
+      "excluded_composite_conflict": 305,
+      "excluded_interval_conflict_only": 0,
+      "excluded_other_metric_conditions": 729
+    },
+    {
+      "period": "ALL",
+      "metric": "energy_by_location",
+      "raw": 259415,
+      "eligible": 258823,
+      "excluded": 592,
+      "eligible_fraction": 0.9977179423,
+      "pa03_reference_eligible": 258819,
+      "pa03_reference_excluded": 596,
+      "newly_eligible": 4,
+      "newly_excluded": 0,
+      "delta_eligible": 4,
+      "excluded_noncanonical": 4,
+      "excluded_composite_conflict": 305,
+      "excluded_interval_conflict_only": 0,
+      "excluded_other_metric_conditions": 283
+    },
+    {
+      "period": "ALL",
+      "metric": "reported_total_duration",
+      "raw": 259415,
+      "eligible": 258779,
+      "excluded": 636,
+      "eligible_fraction": 0.9975483299,
+      "pa03_reference_eligible": 258775,
+      "pa03_reference_excluded": 640,
+      "newly_eligible": 4,
+      "newly_excluded": 0,
+      "delta_eligible": 4,
+      "excluded_noncanonical": 4,
+      "excluded_composite_conflict": 305,
+      "excluded_interval_conflict_only": 0,
+      "excluded_other_metric_conditions": 327
+    },
+    {
+      "period": "ALL",
+      "metric": "active_charging_duration",
+      "raw": 259415,
+      "eligible": 258779,
+      "excluded": 636,
+      "eligible_fraction": 0.9975483299,
+      "pa03_reference_eligible": 258775,
+      "pa03_reference_excluded": 640,
+      "newly_eligible": 4,
+      "newly_excluded": 0,
+      "delta_eligible": 4,
+      "excluded_noncanonical": 4,
+      "excluded_composite_conflict": 305,
+      "excluded_interval_conflict_only": 0,
+      "excluded_other_metric_conditions": 327
+    }
+  ],
+  "rules": "Only exact duplicate treatment and downstream conflict recomputation revise PA-03 base; all shared metric predicates unchanged. Two duration aliases use same reported-duration predicate. Prior replay prerequisite reproduced only as reference, no revised replay output.",
+  "excluded_reason_priority": "Noncanonical extras, canonical composite conflict, canonical repeated interval conflict not already composite, remaining metric conditions.",
+  "notice": "Private row-level staging; filter relevant flag. No final pair selection, gap values, replay, physical capacity, queue or actual waiting outcomes. No public redistribution.",
+  "output_hashes": {
+    "analytical_records_PRIVATE.csv": {
+      "bytes": 133307125,
+      "sha256": "f0f8b59bf3e58004bb604967ccb1af67dacf85e0b783e9bce8cc240e675a8486"
+    },
+    "data_dictionary.csv": {
+      "bytes": 9332,
+      "sha256": "46bad115fd325b9b0c7187e113ba2c13d2d8358f7aea0598f194b8aca0754ca0"
+    },
+    "metric_exclusion_counts.csv": {
+      "bytes": 10780,
+      "sha256": "40efb63e7141e62e106b389db944658da10a63969c83ac2dfb6c3716024c0709"
+    }
+  }
+}
